@@ -5,17 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rednitzhembach / Schwabach 3D Map</title>
   <link rel="icon" href="data:," />
-  <script type="module" crossorigin src="./assets/index-HrF6Kr_c.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C_Mbqke6.css">
+  <script type="module" crossorigin src="./assets/index-DFzO71Mr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C-cImZQw.css">
 </head>
 <body>
   <div id="app"></div>
 
   <!-- Loading Overlay -->
   <div id="loading">
+    <div id="loading-carousel" class="loading-carousel" aria-hidden="true">
+      <div class="loading-bg-slide" data-layer="0"></div>
+      <div class="loading-bg-slide" data-layer="1"></div>
+      <div class="loading-vignette"></div>
+    </div>
     <div class="loading-box">
-      <h2>Rednitzhembach 3D</h2>
-      <p id="loading-status">Lade Kartendaten...</p>
+      <div class="loading-box-head">
+        <h2>Rednitzhembach 3D</h2>
+        <p id="loading-status">Lade Kartendaten...</p>
+      </div>
       <div class="progress-track"><div id="loading-bar" class="progress-bar"></div></div>
     </div>
   </div>
