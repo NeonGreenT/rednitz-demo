@@ -1,0 +1,347 @@
+[
+  {
+    "id": "honda-civic",
+    "brand": "Honda",
+    "model": "Civic",
+    "category": "hatchback",
+    "file": "honda-civic.glb",
+    "paint": [
+      "Car_Paint"
+    ],
+    "credit": {
+      "author": "rifdanzz",
+      "authorUrl": "https://sketchfab.com/rifdanzz",
+      "license": "CC Attribution",
+      "sourceName": "1991 Honda Civic EG6",
+      "sourceUrl": "https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251"
+    }
+  },
+  {
+    "id": "vw-fox",
+    "brand": "Volkswagen",
+    "model": "Fox",
+    "category": "hatchback",
+    "file": "vw-fox.glb",
+    "paint": [
+      "am5eunew1"
+    ],
+    "credit": {
+      "author": "Merc_TV",
+      "authorUrl": "https://sketchfab.com/szymonpasterczyk",
+      "license": "CC Attribution",
+      "sourceName": "Volkswagen Fox 3-Door 2003-2021",
+      "sourceUrl": "https://sketchfab.com/3d-models/23298d52315f4275b3b58231c41e660f"
+    }
+  },
+  {
+    "id": "ford-ka",
+    "brand": "Ford",
+    "model": "Ka",
+    "category": "hatchback",
+    "file": "ford-ka.glb",
+    "paint": [
+      "am5eunew1"
+    ],
+    "credit": {
+      "author": "Merc_TV",
+      "authorUrl": "https://sketchfab.com/szymonpasterczyk",
+      "license": "CC Attribution",
+      "sourceName": "Ford Ka MK2 2008-2016",
+      "sourceUrl": "https://sketchfab.com/3d-models/d2b74e929d9745ea9d151f8e2b195b17"
+    }
+  },
+  {
+    "id": "ford-focus",
+    "brand": "Ford",
+    "model": "Focus",
+    "category": "sedan",
+    "file": "ford-focus.glb",
+    "paint": [
+      "bluteal"
+    ],
+    "credit": {
+      "author": "Luquita",
+      "authorUrl": "https://sketchfab.com/speedmodel",
+      "license": "CC Attribution",
+      "sourceName": "Ford Focus Sedan",
+      "sourceUrl": "https://sketchfab.com/3d-models/ed2e9355b8a64e6a8700973df1a5b8f0"
+    }
+  },
+  {
+    "id": "volvo-v40",
+    "brand": "Volvo",
+    "model": "V40",
+    "category": "wagon",
+    "file": "volvo-v40.glb",
+    "paint": [
+      "DimGray"
+    ],
+    "credit": {
+      "author": "tonielpro520",
+      "authorUrl": "https://sketchfab.com/tonielpro520",
+      "license": "CC Attribution",
+      "sourceName": "1995 Volvo V40 Touring",
+      "sourceUrl": "https://sketchfab.com/3d-models/6e53093cad6b462ca3fd5366c8743c67"
+    }
+  },
+  {
+    "id": "toyota-corolla",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "category": "sedan",
+    "file": "toyota-corolla.glb",
+    "paint": [
+      "body"
+    ],
+    "credit": {
+      "author": "PHAC",
+      "authorUrl": "https://sketchfab.com/phac",
+      "license": "CC Attribution",
+      "sourceName": "Toyota Corolla (KE80)",
+      "sourceUrl": "https://sketchfab.com/3d-models/2b30faa611e64177a94a69098d27d1fb"
+    }
+  },
+  {
+    "id": "volkswagen-bora",
+    "brand": "Volkswagen",
+    "model": "Bora",
+    "category": "sedan",
+    "file": "volkswagen-bora.glb",
+    "paint": [
+      "fh_paint"
+    ],
+    "credit": {
+      "author": "Nieve5677",
+      "authorUrl": "https://sketchfab.com/niev",
+      "license": "CC Attribution",
+      "sourceName": "Volkswagen Bora",
+      "sourceUrl": "https://sketchfab.com/3d-models/a2d7282bb67745b296861fece9385827"
+    }
+  },
+  {
+    "id": "audi-q3",
+    "brand": "Audi",
+    "model": "Q3",
+    "category": "suv",
+    "file": "audi-q3.glb",
+    "paint": [
+      "Carpaint_Pearl_Orange"
+    ],
+    "credit": {
+      "author": "3DCars4U",
+      "authorUrl": "https://sketchfab.com/3dcarsforyou",
+      "license": "CC Attribution",
+      "sourceName": "AUDI Q3 SPORTBACK",
+      "sourceUrl": "https://sketchfab.com/3d-models/a0159b9bee094c2d8f9b9d5694c94f45"
+    }
+  },
+  {
+    "id": "bmw-x6",
+    "brand": "BMW",
+    "model": "X6",
+    "category": "suv",
+    "file": "bmw-x6.glb",
+    "paint": [
+      "Material.001"
+    ],
+    "credit": {
+      "author": "SharkyStudios",
+      "authorUrl": "https://sketchfab.com/sharkycat109",
+      "license": "CC Attribution",
+      "sourceName": "Low Poly BMW X6M Competition",
+      "sourceUrl": "https://sketchfab.com/3d-models/dbc45a151624413aac9a378b570ddd02"
+    }
+  },
+  {
+    "id": "hyundai-ix35",
+    "brand": "Hyundai",
+    "model": "ix35",
+    "category": "suv",
+    "file": "hyundai-ix35.glb",
+    "paint": [
+      "tucson_text"
+    ],
+    "credit": {
+      "author": "Merc_TV",
+      "authorUrl": "https://sketchfab.com/szymonpasterczyk",
+      "license": "CC Attribution",
+      "sourceName": "Hyundai Tucson MK2 2009-2015/Hyundai ix35 MK1",
+      "sourceUrl": "https://sketchfab.com/3d-models/bf674c749d8548dbade14c113316f1e9"
+    }
+  },
+  {
+    "id": "toyota-corolla-cross",
+    "brand": "Toyota",
+    "model": "Corolla Cross",
+    "category": "suv",
+    "file": "toyota-corolla-cross.glb",
+    "paint": [
+      "2020_Toyota_Corolla_Cross_Platinum_White_Pearl_Mica"
+    ],
+    "credit": {
+      "author": "Nieve5677",
+      "authorUrl": "https://sketchfab.com/niev",
+      "license": "CC Attribution",
+      "sourceName": "Toyota Corolla Cross",
+      "sourceUrl": "https://sketchfab.com/3d-models/cc503d26ea694dce85e7d0f1491b0e30"
+    }
+  },
+  {
+    "id": "lexus-rx",
+    "brand": "Lexus",
+    "model": "RX",
+    "category": "suv",
+    "file": "lexus-rx.glb",
+    "paint": [
+      "RX_paint"
+    ],
+    "credit": {
+      "author": "Merc_TV",
+      "authorUrl": "https://sketchfab.com/szymonpasterczyk",
+      "license": "CC Attribution",
+      "sourceName": "Lexus RX 350 MK2 2003-2008",
+      "sourceUrl": "https://sketchfab.com/3d-models/3c232be56b1b44e2aa6000a0f626680c"
+    }
+  },
+  {
+    "id": "fiat-doblo",
+    "brand": "Fiat",
+    "model": "Doblo",
+    "category": "minivan",
+    "file": "fiat-doblo.glb",
+    "paint": [
+      "aki_doblo_body"
+    ],
+    "credit": {
+      "author": "Merc_TV",
+      "authorUrl": "https://sketchfab.com/szymonpasterczyk",
+      "license": "CC Attribution",
+      "sourceName": "Fiat Doblo MK1 2000-2021",
+      "sourceUrl": "https://sketchfab.com/3d-models/11103d960278407b9e612907d26fc63c"
+    }
+  },
+  {
+    "id": "peugeot-partner",
+    "brand": "Peugeot",
+    "model": "Partner",
+    "category": "minivan",
+    "file": "peugeot-partner.glb",
+    "paint": [
+      "Scene_-_Root"
+    ],
+    "credit": {
+      "author": "fishermans garage",
+      "authorUrl": "https://sketchfab.com/fishermans",
+      "license": "CC Attribution",
+      "sourceName": "Peugeot Partner Scale1-85 for 3D-printing",
+      "sourceUrl": "https://sketchfab.com/3d-models/755a58279f6e4635aceb79bc8588ce35"
+    }
+  },
+  {
+    "id": "fiat-ducato",
+    "brand": "Fiat",
+    "model": "Ducato",
+    "category": "minivan",
+    "file": "fiat-ducato.glb",
+    "paint": [
+      "metal"
+    ],
+    "credit": {
+      "author": "razor24",
+      "authorUrl": "https://sketchfab.com/razor24",
+      "license": "CC Attribution",
+      "sourceName": "2014 Fiat Ducato",
+      "sourceUrl": "https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01"
+    }
+  },
+  {
+    "id": "audi-a3",
+    "brand": "Audi",
+    "model": "A3",
+    "category": "hatchback",
+    "file": "audi-a3.glb",
+    "paint": ["paint"],
+    "credit": {
+      "author": "Mona x Supercars",
+      "authorUrl": "",
+      "license": "CC Attribution",
+      "sourceName": "Audi A3",
+      "sourceUrl": "https://sketchfab.com/3d-models/070e6a27527a433baae83f55a40df536"
+    }
+  },
+  {
+    "id": "vw-up",
+    "brand": "Volkswagen",
+    "model": "up!",
+    "category": "hatchback",
+    "file": "vw-up.glb",
+    "paint": ["BodyPaint"],
+    "credit": {
+      "author": "esprit3d.website",
+      "authorUrl": "",
+      "license": "CC Attribution",
+      "sourceName": "Volkswagen up!",
+      "sourceUrl": "https://sketchfab.com/3d-models/65d0be2f60fe49e6bb7a016efc8e5cb3"
+    }
+  },
+  {
+    "id": "ford-fiesta",
+    "brand": "Ford",
+    "model": "Fiesta",
+    "category": "hatchback",
+    "file": "ford-fiesta.glb",
+    "paint": ["primary"],
+    "credit": {
+      "author": "Ruleta",
+      "authorUrl": "",
+      "license": "CC Attribution",
+      "sourceName": "Ford Fiesta",
+      "sourceUrl": "https://sketchfab.com/3d-models/f3a9d5d1fc9142d297f8d3c4d9b91431"
+    }
+  },
+  {
+    "id": "bmw-e39",
+    "brand": "BMW",
+    "model": "5er (E39)",
+    "category": "sedan",
+    "file": "bmw-e39.glb",
+    "paint": ["body"],
+    "credit": {
+      "author": "Black Snow",
+      "authorUrl": "",
+      "license": "CC Attribution",
+      "sourceName": "BMW E39",
+      "sourceUrl": "https://sketchfab.com/3d-models/none-531a5a93da5d493d9918eb36f011c20d"
+    }
+  },
+  {
+    "id": "skoda-superb",
+    "brand": "Skoda",
+    "model": "Superb",
+    "category": "sedan",
+    "file": "skoda-superb.glb",
+    "paint": ["primary"],
+    "credit": {
+      "author": "BHP3D",
+      "authorUrl": "",
+      "license": "CC Attribution",
+      "sourceName": "Skoda Superb",
+      "sourceUrl": "https://sketchfab.com/3d-models/2da5059c3068448b9541eafb930a45a0"
+    }
+  },
+  {
+    "id": "bmw-x1",
+    "brand": "BMW",
+    "model": "X1",
+    "category": "suv",
+    "file": "bmw-x1.glb",
+    "paint": ["Material_0"],
+    "credit": {
+      "author": "Merc_TV",
+      "authorUrl": "https://sketchfab.com/szymonpasterczyk",
+      "license": "CC Attribution",
+      "sourceName": "BMW X1",
+      "sourceUrl": "https://sketchfab.com/3d-models/302b32456b054dbdb5b72a08aca2bb80"
+    }
+  }
+]

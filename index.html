@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rednitzhembach / Schwabach 3D Map</title>
+  <link rel="icon" href="data:," />
+  <script type="module" crossorigin src="./assets/index-HrF6Kr_c.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C_Mbqke6.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Loading Overlay -->
+  <div id="loading">
+    <div class="loading-box">
+      <h2>Rednitzhembach 3D</h2>
+      <p id="loading-status">Lade Kartendaten...</p>
+      <div class="progress-track"><div id="loading-bar" class="progress-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- Pointer Lock Start Overlay -->
+  <div id="start-overlay" class="hidden">
+    <div class="start-card">
+      <h1>Rednitzhembach 3D Map</h1>
+      <p class="subtitle">Bayern OpenData (LoD2 + DGM1) &amp; OpenStreetMap</p>
+      <div id="app-version-start" class="app-version-start"></div>
+      <button id="btn-play">Klicken zum Starten (FPS / Fly)</button>
+      <div class="controls-grid">
+        <div><b>W A S D</b> Bewegen</div>
+        <div><b>Maus</b> Umschauen</div>
+        <div><b>Shift</b> Sprint / Schnell</div>
+        <div><b>Space</b> Springen / Hoch</div>
+        <div><b>F</b> FPS ↔ Flugmodus</div>
+        <div><b>Mausrad</b> Flugtempo</div>
+        <div><b>1–9</b> Schnell-Teleport</div>
+        <div><b>E</b> Orts- &amp; Denkmalinfo</div>
+        <div><b>Tab</b> Große Karte &amp; Overlays</div>
+        <div><b>P</b> Fotomodus (PNG)</div>
+        <div><b>ESC</b> Maus freigeben</div>
+      </div>
+      <p class="credit"><a href="credits.html" target="_blank" rel="noopener">Alle Quellen und Lizenzen</a></p>
+      <p class="credit">Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0) &amp; © OpenStreetMap-Mitwirkende</p>
+      <p class="credit">Fotofassaden (entzerrt, retuschiert): Ev. Kirche nach Fotos von <a href="https://commons.wikimedia.org/wiki/File:Ev_kirche_Rednitzhembach_20110705-01.JPG" target="_blank" rel="noopener">Hans A. Rosbach</a>, Bearbeitung ebenfalls <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; Rother Str. und Wilhelm-Drescher-Str. nach <a href="https://commons.wikimedia.org/wiki/Category:Rednitzhembach" target="_blank" rel="noopener">Wikimedia Commons</a>: Micha Krause (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Bearbeitung ebenso), Flodur63 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), Kd6=dra (CC0). Baudenkmäler nachmodelliert nach Fotos auf Wikimedia Commons (u. a. Micha Krause, Kd6=dra, Schübel, WMguegafue, Matthias Rex). Texturen &amp; Himmel: Poly Haven (CC0). Bäume: ez-tree (MIT)</p>
+    </div>
+  </div>
+
+  <!-- Crosshair & Real Building Info -->
+  <div id="crosshair" class="hidden"></div>
+  <div id="target-info" class="target-info hidden"></div>
+
+  <!-- Minimal HUD -->
+  <div id="hud" class="hidden">
+    <div class="hud-top-left">
+      <div class="hud-header-row">
+        <div id="hud-mode" class="badge">FPS-MODUS</div>
+        <div id="hud-place" class="hud-place hidden"></div>
+      </div>
+      <div id="hud-info" class="hud-text">Höhe: -- m ü. NN | FPS: --</div>
+      <div id="hud-hint" class="hud-sub">[F] Flugmodus · [Tab] Karte · [P] Foto · [E] Info · [1-9] Teleport</div>
+    </div>
+    <div class="hud-top-right">
+      <canvas id="minimap" width="180" height="180"></canvas>
+      <div id="teleport-bar" class="teleport-bar"></div>
+    </div>
+    <div id="hud-version" class="hud-version"></div>
+  </div>
+
+  <!-- Info-Fenster [E] für Gebäude, Denkmäler (BLfD), Mühlen & Ortsteile -->
+  <div id="info-modal" class="info-modal hidden" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="info-modal-card">
+      <div class="info-modal-head">
+        <span id="info-modal-badge" class="info-badge">Ortsinfo</span>
+        <button id="info-modal-close" class="info-close" title="Schließen [E / ESC]">×</button>
+      </div>
+      <h2 id="info-modal-title">Rednitzhembach</h2>
+      <div id="info-modal-meta" class="info-meta"></div>
+      <div id="info-modal-body" class="info-body"></div>
+      <div id="info-modal-source" class="info-source"></div>
+    </div>
+  </div>
+
+  <!-- Große interaktive Übersichtskarte [Tab] / Klick auf Minimap -->
+  <div id="map-modal" class="map-modal hidden" role="dialog" aria-modal="true" aria-label="Interaktive Übersichtskarte">
+    <div class="map-modal-shell">
+      <div class="map-topbar">
+        <div class="map-title-group">
+          <strong>🗺️ Rednitzhembach Karte</strong>
+          <div class="map-search-wrap">
+            <input id="map-search" type="search" placeholder="🔍 Adresse, Straße, Ort oder Pin suchen…" autocomplete="off" />
+            <div id="map-search-results" class="map-search-results hidden"></div>
+          </div>
+        </div>
+        <button id="map-modal-close" class="info-close" title="Schließen [Tab / ESC]">×</button>
+      </div>
+      <div id="map-basemaps" class="map-basemaps"></div>
+      <div class="map-overlays">
+        <span class="map-ov-label">Overlays:</span>
+        <label><input type="checkbox" data-ov="trails" checked /> 🥾 Wander-/Waldwege</label>
+        <label><input type="checkbox" data-ov="monuments" checked /> 🏛️ Denkmäler (BLfD)</label>
+        <label><input type="checkbox" data-ov="places" checked /> 📍 Ortsteile</label>
+        <label><input type="checkbox" data-ov="alkis" /> 📐 Kataster-Grenzen</label>
+        <label><input type="checkbox" data-ov="contours" /> ⛰️ Höhenlinien</label>
+        <label><input type="checkbox" data-ov="flood" /> 🌊 Hochwasser (HQ100)</label>
+        <label><input type="checkbox" data-ov="wiki" /> 📖 Wikipedia-Orte</label>
+      </div>
+      <div class="map-stage">
+        <canvas id="map-modal-canvas"></canvas>
+        <div class="map-fab">
+          <button id="map-zoom-in" title="Hineinzoomen">+</button>
+          <button id="map-zoom-out" title="Herauszoomen">−</button>
+          <button id="map-center-btn" title="Auf meine Position zentrieren">⌖</button>
+        </div>
+      </div>
+      <div class="map-footer">
+        <div id="map-status" class="map-status">Klick auf die Karte setzt ein Ziel · Doppelklick teleportiert.</div>
+        <div class="map-footer-actions">
+          <div class="map-route-modes" title="Routenmodus">
+            <button class="map-rm-btn active" data-rm="foot">🚶 Fuß</button>
+            <button class="map-rm-btn" data-rm="bike">🚲 Rad</button>
+            <button class="map-rm-btn" data-rm="car">🚗 Auto</button>
+          </div>
+          <button id="map-route-btn" class="map-sec-btn" disabled>🧭 Route</button>
+          <button id="map-route-clear" class="map-sec-btn hidden" title="Route ausblenden">✕ Route</button>
+          <button id="map-pin-save" class="map-sec-btn" title="Aktuellen Zielpunkt (oder Position) als Favorit speichern">⭐ Pin speichern</button>
+          <button id="map-tp-btn" class="map-tp-btn" disabled>📍 Teleport</button>
+        </div>
+      </div>
+      <div id="map-credit" class="map-credit"></div>
+    </div>
+  </div>
+
+</body>
+</html>

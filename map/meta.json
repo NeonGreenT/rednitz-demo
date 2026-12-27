@@ -1,0 +1,508 @@
+{
+  "name": "Rednitzhembach, Schwabach, Roth-Nord, Büchenbach, Pfaffenhofen & Schwanstetten (11x7 km)",
+  "width": 11000,
+  "depth": 7000,
+  "originE": 651000,
+  "originN": 5463000,
+  "minX": -5000,
+  "minZ": -3000,
+  "terrainStep": 2,
+  "gridX": 5501,
+  "gridZ": 3501,
+  "minElev": 309.0260009765625,
+  "maxElev": 456.5099792480469,
+  "baseElevation": 313,
+  "buildingCount": 26603,
+  "treeCount": 1116277,
+  "bushCount": 459132,
+  "carCount": 1862,
+  "orthoTiles": [
+    {
+      "col": 0,
+      "row": 6,
+      "file": "map/ortho_0_6.ktx2"
+    },
+    {
+      "col": 0,
+      "row": 5,
+      "file": "map/ortho_0_5.ktx2"
+    },
+    {
+      "col": 0,
+      "row": 4,
+      "file": "map/ortho_0_4.ktx2"
+    },
+    {
+      "col": 0,
+      "row": 3,
+      "file": "map/ortho_0_3.ktx2"
+    },
+    {
+      "col": 0,
+      "row": 2,
+      "file": "map/ortho_0_2.ktx2"
+    },
+    {
+      "col": 0,
+      "row": 1,
+      "file": "map/ortho_0_1.ktx2"
+    },
+    {
+      "col": 0,
+      "row": 0,
+      "file": "map/ortho_0_0.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 6,
+      "file": "map/ortho_1_6.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 5,
+      "file": "map/ortho_1_5.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 4,
+      "file": "map/ortho_1_4.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 3,
+      "file": "map/ortho_1_3.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 2,
+      "file": "map/ortho_1_2.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 1,
+      "file": "map/ortho_1_1.ktx2"
+    },
+    {
+      "col": 1,
+      "row": 0,
+      "file": "map/ortho_1_0.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 6,
+      "file": "map/ortho_2_6.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 5,
+      "file": "map/ortho_2_5.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 4,
+      "file": "map/ortho_2_4.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 3,
+      "file": "map/ortho_2_3.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 2,
+      "file": "map/ortho_2_2.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 1,
+      "file": "map/ortho_2_1.ktx2"
+    },
+    {
+      "col": 2,
+      "row": 0,
+      "file": "map/ortho_2_0.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 6,
+      "file": "map/ortho_3_6.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 5,
+      "file": "map/ortho_3_5.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 4,
+      "file": "map/ortho_3_4.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 3,
+      "file": "map/ortho_3_3.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 2,
+      "file": "map/ortho_3_2.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 1,
+      "file": "map/ortho_3_1.ktx2"
+    },
+    {
+      "col": 3,
+      "row": 0,
+      "file": "map/ortho_3_0.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 6,
+      "file": "map/ortho_4_6.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 5,
+      "file": "map/ortho_4_5.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 4,
+      "file": "map/ortho_4_4.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 3,
+      "file": "map/ortho_4_3.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 2,
+      "file": "map/ortho_4_2.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 1,
+      "file": "map/ortho_4_1.ktx2"
+    },
+    {
+      "col": 4,
+      "row": 0,
+      "file": "map/ortho_4_0.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 6,
+      "file": "map/ortho_5_6.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "file": "map/ortho_5_5.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "file": "map/ortho_5_4.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 3,
+      "file": "map/ortho_5_3.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 2,
+      "file": "map/ortho_5_2.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 1,
+      "file": "map/ortho_5_1.ktx2"
+    },
+    {
+      "col": 5,
+      "row": 0,
+      "file": "map/ortho_5_0.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 6,
+      "file": "map/ortho_6_6.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "file": "map/ortho_6_5.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "file": "map/ortho_6_4.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 3,
+      "file": "map/ortho_6_3.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 2,
+      "file": "map/ortho_6_2.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 1,
+      "file": "map/ortho_6_1.ktx2"
+    },
+    {
+      "col": 6,
+      "row": 0,
+      "file": "map/ortho_6_0.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 6,
+      "file": "map/ortho_7_6.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "file": "map/ortho_7_5.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "file": "map/ortho_7_4.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 3,
+      "file": "map/ortho_7_3.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 2,
+      "file": "map/ortho_7_2.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 1,
+      "file": "map/ortho_7_1.ktx2"
+    },
+    {
+      "col": 7,
+      "row": 0,
+      "file": "map/ortho_7_0.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 6,
+      "file": "map/ortho_8_6.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "file": "map/ortho_8_5.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "file": "map/ortho_8_4.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 3,
+      "file": "map/ortho_8_3.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 2,
+      "file": "map/ortho_8_2.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 1,
+      "file": "map/ortho_8_1.ktx2"
+    },
+    {
+      "col": 8,
+      "row": 0,
+      "file": "map/ortho_8_0.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 6,
+      "file": "map/ortho_9_6.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "file": "map/ortho_9_5.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "file": "map/ortho_9_4.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 3,
+      "file": "map/ortho_9_3.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 2,
+      "file": "map/ortho_9_2.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 1,
+      "file": "map/ortho_9_1.ktx2"
+    },
+    {
+      "col": 9,
+      "row": 0,
+      "file": "map/ortho_9_0.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 6,
+      "file": "map/ortho_10_6.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "file": "map/ortho_10_5.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "file": "map/ortho_10_4.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 3,
+      "file": "map/ortho_10_3.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "file": "map/ortho_10_2.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 1,
+      "file": "map/ortho_10_1.ktx2"
+    },
+    {
+      "col": 10,
+      "row": 0,
+      "file": "map/ortho_10_0.ktx2"
+    }
+  ],
+  "tilesX": 11,
+  "tilesY": 7,
+  "binGzip": true,
+  "spawns": [
+    {
+      "name": "Evang. Kirche (St. Antonius)",
+      "x": 168,
+      "z": 86
+    },
+    {
+      "name": "Altes Rathaus (Rother Str. 16)",
+      "x": 163,
+      "z": 34
+    },
+    {
+      "name": "Der Große Knoten (Kreisel)",
+      "x": 448,
+      "z": 738
+    },
+    {
+      "name": "Kahnfahrt Rednitzhembach",
+      "x": -288,
+      "z": -347
+    },
+    {
+      "name": "Schule (Rother Straße)",
+      "x": -196,
+      "z": -338
+    },
+    {
+      "name": "REWE & Metzgerei Krug",
+      "x": 398,
+      "z": 692
+    },
+    {
+      "name": "Sonderpreis-Baumarkt",
+      "x": 482,
+      "z": 885
+    },
+    {
+      "name": "Oberfichtenmühle",
+      "x": 1180,
+      "z": 40
+    },
+    {
+      "name": "Weihersmühle",
+      "x": -2450,
+      "z": 330
+    }
+  ],
+  "imageLimits": {
+    "tex": 640,
+    "facades": 768
+  },
+  "mobileImages": [
+    "tex/asphalt_col.jpg",
+    "tex/asphalt_nor.jpg",
+    "tex/brick_col.jpg",
+    "tex/brick_nor.jpg",
+    "tex/forest_col.jpg",
+    "tex/forest_nor.jpg",
+    "tex/grass_col.jpg",
+    "tex/grass_nor.jpg",
+    "tex/gravel_col.jpg",
+    "tex/gravel_nor.jpg",
+    "tex/lidar_relief.jpg",
+    "tex/lidar_relief_m.jpg",
+    "tex/metal_col.jpg",
+    "tex/metal_nor.jpg",
+    "tex/pinebark_col.jpg",
+    "tex/pinebark_nor.jpg",
+    "tex/plaster_col.jpg",
+    "tex/plaster_nor.jpg",
+    "tex/roof_col.jpg",
+    "tex/roof_nor.jpg",
+    "tex/sandstone_col.jpg",
+    "tex/sandstone_nor.jpg",
+    "tex/wood_col.jpg",
+    "tex/wood_nor.jpg",
+    "facades/kirche_chor_s.jpg",
+    "facades/kirche_dachreiter_n.jpg",
+    "facades/kirche_dachreiter_o.jpg",
+    "facades/kirche_dachreiter_s.jpg",
+    "facades/kirche_dachreiter_w1.jpg",
+    "facades/kirche_dachreiter_w2.jpg",
+    "facades/kirche_giebel_o.jpg",
+    "facades/rother10_o.jpg",
+    "facades/rother12_o.jpg",
+    "facades/rother4_n.jpg",
+    "facades/rother4_o.jpg",
+    "facades/rother8_o.jpg",
+    "facades/rother8_s.jpg",
+    "facades/wd13_w1.jpg",
+    "facades/wd13_w2.jpg",
+    "facades/wd2_n.jpg",
+    "facades/wd5_o.jpg",
+    "facades/wd5_s.jpg",
+    "facades/wd8b_o2.jpg"
+  ],
+  "orthoPreviews": true,
+  "groundBorder": 0.0625,
+  "heightFile": "heights-v1.bin"
+}

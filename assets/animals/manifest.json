@@ -1,0 +1,345 @@
+{
+  "generatedAt": "2026-12-26T15:17:28.344Z",
+  "note": "Realistische, offen lizenzierte 3D-Tiermodelle (GLB) fuer Rednitzhembach – noch nicht in die 3D-Szene eingebunden.",
+  "models": [
+    {
+      "file": "katze_getigert.glb",
+      "species": "katze",
+      "label": "Hauskatze (getigert)",
+      "targetHeightM": 0.28,
+      "sizeBytes": 151876,
+      "triangles": 3914,
+      "vertices": 2798,
+      "materials": 1,
+      "textures": 1,
+      "rigged": true,
+      "animations": [
+        "Walking"
+      ],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        65534,
+        65534,
+        45916
+      ],
+      "license": "CC-BY-4.0",
+      "author": "Erina eka syaharani (https://sketchfab.com/erinaekasyaharani)",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sourceId": "cat-walk-fc6e597a",
+      "sourceUrl": "https://sketchfab.com/3d-models/fc6e597a81ce4dc291dcca6a9e6888ba",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/cat-walk-fc6e597a/cat-walk-fc6e597a.glb"
+    },
+    {
+      "file": "katze_schwarz.glb",
+      "species": "katze",
+      "label": "Hauskatze (schwarz)",
+      "targetHeightM": 0.28,
+      "sizeBytes": 319056,
+      "triangles": 7372,
+      "vertices": 4901,
+      "materials": 2,
+      "textures": 2,
+      "rigged": true,
+      "animations": [
+        "Take 001"
+      ],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        65534,
+        59486,
+        65534
+      ],
+      "license": "CC-BY-4.0",
+      "author": "Evil_Katz (https://sketchfab.com/Evil_Katz)",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sourceId": "an-animated-cat-aec25699",
+      "sourceUrl": "https://sketchfab.com/3d-models/aec25699660043a29595f9572149d1e8",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/an-animated-cat-aec25699/an-animated-cat-aec25699.glb"
+    },
+    {
+      "file": "reh.glb",
+      "species": "reh",
+      "label": "Europaeisches Reh",
+      "targetHeightM": 0.95,
+      "sizeBytes": 421856,
+      "triangles": 2286,
+      "vertices": 1347,
+      "materials": 1,
+      "textures": 2,
+      "rigged": true,
+      "animations": [],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        15480,
+        39180,
+        65534
+      ],
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "sourceId": "deer-roe-tabby-01",
+      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Deer_Roe_Tabby_01",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/deer-roe-tabby-01/deer-roe-tabby-01.glb"
+    },
+    {
+      "file": "hirsch.glb",
+      "species": "hirsch",
+      "label": "Rothirsch (Geweih)",
+      "targetHeightM": 1.85,
+      "sizeBytes": 94968,
+      "triangles": 1644,
+      "vertices": 3312,
+      "materials": 1,
+      "textures": 1,
+      "rigged": false,
+      "animations": [],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        29242,
+        65326,
+        65534
+      ],
+      "license": "CC-BY-3.0",
+      "author": "Elk by Poly by Google, CC BY 3.0, from Google Poly (https://poly.google.com/view/bO8XPdrAb5G)",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/google-poly-glb",
+      "sourceId": "elk-bo8xpdrab5g",
+      "sourceUrl": "https://polygone.art/#page=model&guid=bO8XPdrAb5G",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/google-poly-glb/resolve/main/objects/elk-bo8xpdrab5g/elk-bo8xpdrab5g.glb"
+    },
+    {
+      "file": "hirsch_rehbock.glb",
+      "species": "hirsch",
+      "label": "Rehbock / Hirsch",
+      "targetHeightM": 1.35,
+      "sizeBytes": 88724,
+      "triangles": 1318,
+      "vertices": 2670,
+      "materials": 1,
+      "textures": 1,
+      "rigged": false,
+      "animations": [],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        21098,
+        65534,
+        64646
+      ],
+      "license": "CC-BY-3.0",
+      "author": "Mule deer by Poly by Google, CC BY 3.0, from Google Poly (https://poly.google.com/view/e6mV6AYvIrE)",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/google-poly-glb",
+      "sourceId": "mule-deer-e6mv6ayvire",
+      "sourceUrl": "https://polygone.art/#page=model&guid=e6mV6AYvIrE",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/google-poly-glb/resolve/main/objects/mule-deer-e6mv6ayvire/mule-deer-e6mv6ayvire.glb"
+    },
+    {
+      "file": "hase.glb",
+      "species": "hase",
+      "label": "Feldhase / Kaninchen",
+      "targetHeightM": 0.32,
+      "sizeBytes": 86684,
+      "triangles": 2578,
+      "vertices": 1597,
+      "materials": 1,
+      "textures": 1,
+      "rigged": true,
+      "animations": [
+        "Take 001"
+      ],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        34124,
+        60910,
+        65534
+      ],
+      "license": "CC-BY-4.0",
+      "author": "FourthGreen (https://sketchfab.com/FourthGreen)",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sourceId": "rabbit-rigged-e7213589",
+      "sourceUrl": "https://sketchfab.com/3d-models/e7213589744d436b9d96e2dbb31198a5",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/rabbit-rigged-e7213589/rabbit-rigged-e7213589.glb"
+    },
+    {
+      "file": "hund_schaeferhund.glb",
+      "species": "hund",
+      "label": "Deutscher Schaeferhund",
+      "targetHeightM": 0.65,
+      "sizeBytes": 547564,
+      "triangles": 2232,
+      "vertices": 1319,
+      "materials": 1,
+      "textures": 2,
+      "rigged": true,
+      "animations": [],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        14440,
+        40652,
+        65534
+      ],
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "sourceId": "dog-germanshepard-01",
+      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Dog_GermanShepard_01",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/dog-germanshepard-01/dog-germanshepard-01.glb"
+    },
+    {
+      "file": "hund_beagle.glb",
+      "species": "hund",
+      "label": "Beagle",
+      "targetHeightM": 0.42,
+      "sizeBytes": 1037756,
+      "triangles": 2902,
+      "vertices": 1744,
+      "materials": 1,
+      "textures": 2,
+      "rigged": true,
+      "animations": [],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        21226,
+        59430,
+        65534
+      ],
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "sourceId": "dog-beagle-01",
+      "sourceUrl": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Animals/Dog_Beagle_01",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/dog-beagle-01/dog-beagle-01.glb"
+    },
+    {
+      "file": "hund_dobermann.glb",
+      "species": "hund",
+      "label": "Dobermann",
+      "targetHeightM": 0.72,
+      "sizeBytes": 224576,
+      "triangles": 16672,
+      "vertices": 11903,
+      "materials": 2,
+      "textures": 2,
+      "rigged": false,
+      "animations": [],
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "rawDimensions": [
+        65534,
+        65534,
+        61830
+      ],
+      "license": "CC-BY-4.0",
+      "author": "InaweofGod (https://sketchfab.com/InaweofGod)",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sourceId": "doberman-b21b9753",
+      "sourceUrl": "https://sketchfab.com/3d-models/b21b9753332d4e46a3deee2b0151bd8e",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/doberman-b21b9753/doberman-b21b9753.glb"
+    },
+    {
+      "file": "huhn.glb",
+      "id": "bird-chicken-brown-01",
+      "species": "huhn",
+      "label": "Huhn (braun)",
+      "targetHeightM": 0.36,
+      "sizeBytes": 165564,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/bird-chicken-brown-01/bird-chicken-brown-01.glb"
+    },
+    {
+      "file": "pferd_braun.glb",
+      "id": "horse-brown-01",
+      "species": "pferd",
+      "label": "Pferd (braun)",
+      "targetHeightM": 1.65,
+      "sizeBytes": 189472,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/horse-brown-01/horse-brown-01.glb"
+    },
+    {
+      "file": "kuh_braun.glb",
+      "id": "cow-brown-01",
+      "species": "kuh",
+      "label": "Kuh (braun)",
+      "targetHeightM": 1.45,
+      "sizeBytes": 445900,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/cow-brown-01/cow-brown-01.glb"
+    },
+    {
+      "file": "kuh_schwarz.glb",
+      "id": "cow-black-01",
+      "species": "kuh",
+      "label": "Kuh (schwarz-weiß)",
+      "targetHeightM": 1.45,
+      "sizeBytes": 451452,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/cow-black-01/cow-black-01.glb"
+    },
+    {
+      "file": "schaf.glb",
+      "id": "sheep-white-01",
+      "species": "schaf",
+      "label": "Schaf (weiß)",
+      "targetHeightM": 0.78,
+      "sizeBytes": 625548,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/sheep-white-01/sheep-white-01.glb"
+    },
+    {
+      "file": "ziege.glb",
+      "id": "goat-brown-01",
+      "species": "ziege",
+      "label": "Ziege (braun)",
+      "targetHeightM": 0.72,
+      "sizeBytes": 646932,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/goat-brown-01/goat-brown-01.glb"
+    }
+  ]
+}
