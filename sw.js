@@ -53,7 +53,7 @@ self.addEventListener('fetch', (event) => {
 
   // Stale-While-Revalidate für große Kartendaten-JSONs (roads.json, osm.json, buildings.json, places-info.json …):
   // Sofortiger 0-ms-Start aus dem Cache + leise Hintergrund-Aktualisierung!
-  if (DATA_JSON_RE.test(url.pathname)) {
+  if (DATA_JSON_RE.test(url.pathname) && !url.pathname.endsWith('/map/meta.json')) {
     event.respondWith(
       caches.open(RUNTIME_CACHE).then(async (cache) => {
         const cached = await cache.match(req);
