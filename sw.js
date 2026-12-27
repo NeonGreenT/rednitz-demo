@@ -2,8 +2,8 @@
 // - Große, statische Daten (map/*, assets/cars/*, assets/animals/*, assets/tex/*, assets/audio/*, *.hdr, *.jpg, *.bin, *.bc1, *.etc, *.glb): Cache-First
 // - HTML & JSON-Kataloge: Network-First mit Cache-Fallback, damit neue Versionen & Updates sofort erscheinen!
 
-const ASSET_CACHE = 'rednitz-assets-v3';
-const RUNTIME_CACHE = 'rednitz-runtime-v3';
+const ASSET_CACHE = 'rednitz-assets-v4';
+const RUNTIME_CACHE = 'rednitz-runtime-v4';
 
 const IMMUTABLE_RE = /(\.(?:bc1|etc|ktx2|bin|gz|glb|hdr|ogg|mp3|jpg|jpeg|png|webp|wasm|ttf|woff2?)(?:\?|$))/i;
 const HASHED_BUNDLE_RE = /\/assets\/[^/]+-[A-Za-z0-9_-]{6,}\.(?:js|css)$/i;
