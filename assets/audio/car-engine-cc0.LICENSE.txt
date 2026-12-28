@@ -1,0 +1,22 @@
+Motoraufnahme: Car Starting and Accelerating
+Urheber: jackthemurray
+Quelle: https://freesound.org/people/jackthemurray/sounds/433584/
+Lizenz: Creative Commons CC0 1.0 Universal
+Lizenztext: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Abgerufen: 28.12.2026
+Ausgangsdatei: https://cdn.freesound.org/previews/433/433584_5618682-hq.mp3
+
+Bearbeitung: Mono, 24 kHz PCM16; DC entfernt, Pegel angepasst, 30-ms-
+Loop-Ueberblendung. Vier Abschnitte einer echten Auspuffaufnahme:
+Leerlauf 4.50-6.50 s; Teillast 12.60-13.25 s; Gasstoss 13.75-14.75 s;
+Abtouren 18.00-18.65 s. Keine getrennten Vollgas-Pruefstandsaufnahmen;
+Last und Drehzahl werden mit diesen Klangbereichen modelliert.
+
+Umsetzung: kontinuierliche AudioBufferSource-Loops, gleiche Leistung beim
+Crossfade, AudioParam-Glattung; kein JS-Callback pro Audioblock.
+Referenzen: MDN AudioBufferSourceNode / AudioParam.setTargetAtTime;
+Antonio-R1/engine-sound-generator (AudioWorklet als Alternative untersucht).
+Es wurde kein Fremdcode uebernommen.
+
+SHA256 Ausgangs-MP3: b5968ab90cf9d3a55be298fbd8ac8634b29823692f174d5202a4c9a42c32202b
+SHA256 PCM-Bank: 9286f54d591a23f452064ec251f2e99f36b311d1141a95bf5b686021fccbf044
