@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sourceCommit": "b54011a",
-  "checkedAt": "2026-12-28T19:37:48.040Z",
+  "sourceCommit": "ff61adb",
+  "checkedAt": "2026-12-28T23:12:37.763Z",
   "checks": {
     "crossings": true,
     "pc": true,
@@ -9,16 +9,16 @@
   },
   "browsers": {
     "pc": {
-      "readyMs": 69435,
-      "frames": 640,
-      "drawCalls": 1471,
-      "triangles": 9376468,
-      "fps": 20.605930204653426,
+      "readyMs": 94802,
+      "frames": 966,
+      "drawCalls": 999,
+      "triangles": 8174391,
+      "fps": 23.7041719342619,
       "heap": {
-        "usedSize": 361617000,
-        "totalSize": 464535552,
-        "embedderHeapUsedSize": 70169000,
-        "backingStorageSize": 1253831476
+        "usedSize": 385830432,
+        "totalSize": 448425984,
+        "embedderHeapUsedSize": 76768160,
+        "backingStorageSize": 817342207
       },
       "detailLevel": 3,
       "pixelRatio": 0.85,
@@ -29,8 +29,8 @@
       ],
       "startup": {
         "earlyUI": false,
-        "frames": 65,
-        "maxGapMs": 145.89999999999418,
+        "frames": 57,
+        "maxGapMs": 166.79999999998836,
         "lateModels": 0
       },
       "map": {
@@ -40,16 +40,16 @@
       "passed": true
     },
     "mobile": {
-      "readyMs": 43116,
-      "frames": 1022,
-      "drawCalls": 1246,
-      "triangles": 7112209,
-      "fps": 39.81944086522137,
+      "readyMs": 41653,
+      "frames": 1001,
+      "drawCalls": 1147,
+      "triangles": 8349485,
+      "fps": 45.82730342499362,
       "heap": {
-        "usedSize": 353447852,
-        "totalSize": 468463616,
-        "embedderHeapUsedSize": 67304088,
-        "backingStorageSize": 1195948384
+        "usedSize": 360904168,
+        "totalSize": 482242560,
+        "embedderHeapUsedSize": 68112664,
+        "backingStorageSize": 1388964684
       },
       "detailLevel": 3,
       "pixelRatio": 1,
@@ -60,8 +60,8 @@
       ],
       "startup": {
         "earlyUI": false,
-        "frames": 132,
-        "maxGapMs": 125.09999999999854,
+        "frames": 117,
+        "maxGapMs": 132,
         "lateModels": 0
       },
       "map": {
@@ -424,9 +424,9 @@
       "bytes": 463006,
       "sha256": "afa8e7d836bbacd209b563f436eef6888f1c8b45db094db804fe02448abc7aaf"
     },
-    "assets/ez-tree.es-Cj7xlvVX.js": {
+    "assets/ez-tree.es-BfxgP5kq.js": {
       "bytes": 3998381,
-      "sha256": "85fd08c96fd551dfccba46be6935e747fa40433294b66aa6017250c795c1cd4d"
+      "sha256": "f22c62d4561142ae0eb421ae00804b4ea3d7803afecac214919cf15403e76df4"
     },
     "assets/facades/kirche_chor_s.jpg": {
       "bytes": 260355,
@@ -512,13 +512,17 @@
       "bytes": 116712,
       "sha256": "478b075b809b7d4afb36ea5d86419acc652c90f9829c190c0f41c1cae0c7e715"
     },
+    "assets/geometryWarmup-BWuFsTQZ.js": {
+      "bytes": 883,
+      "sha256": "abcac10d4ca42d2c2c948a257fe4153e80db20f63c6e0ff4187ec181fc1424bc"
+    },
     "assets/index-BKBTOsqd.css": {
       "bytes": 19775,
       "sha256": "b642da49dbc0c19f53a79136bc07112677054dcda70a45f01a51e193d2be0bdd"
     },
-    "assets/index-CYiysTnQ.js": {
-      "bytes": 1777423,
-      "sha256": "21e412b2c121ea3daf8cad80ad05ba377b79316b02ce5e972e89726b2de0d214"
+    "assets/index-CBj3btZJ.js": {
+      "bytes": 1780786,
+      "sha256": "51249aebaf72b77abd8a7a0c259c0c1fc506ba2121dac0364a0b9b46ff0157e5"
     },
     "assets/loading/01_rednitz_rednitzhembach_st_antonius_hero.webp": {
       "bytes": 196916,
@@ -624,9 +628,9 @@
       "bytes": 12763,
       "sha256": "a8b181ca94ad026ac555a7c6e1760711a38870f21930b4f0ebd4683304786480"
     },
-    "assets/perfProfiler-D-072-tL.js": {
+    "assets/perfProfiler-CWKGYilf.js": {
       "bytes": 12398,
-      "sha256": "23bf85c278418b429589266eca82873ba038016ee583c9952809ab45809e6ec2"
+      "sha256": "3ef5da3f5ff05c1320794d974de65415e0e6f23fa781b3a8060db4401fc058c7"
     },
     "assets/satellites.json": {
       "bytes": 24015,
@@ -749,8 +753,8 @@
       "sha256": "34c8c935c2b87a8e51cfc38e696c76a484f3be342da4208dc5a8d955fb787833"
     },
     "index.html": {
-      "bytes": 8172,
-      "sha256": "c5e5a800ff3b44f02fe9be608c05abbef0f16a71fd4cb416a113935ab2d4ae76"
+      "bytes": 8317,
+      "sha256": "478f0adeefa7ecba092a664af94fa39b492d0271db56f633b027d23e0352d984"
     },
     "infra.json": {
       "bytes": 76981,
@@ -1598,7 +1602,7 @@
     },
     "map/buildings/manifest.json": {
       "bytes": 32051,
-      "sha256": "a89b6df813750912a5d4ad0a5e4c36e36feecba2d95d2751455b24ce032f449a"
+      "sha256": "550f06db59df1e8df8c7395c0f5310d69d588e84810069080b26d6d8d1fc3477"
     },
     "map/buildings/roof-collision-e1ff9d146574b28d.bin.gz": {
       "bytes": 3204243,
@@ -3098,7 +3102,7 @@
     },
     "version.json": {
       "bytes": 55,
-      "sha256": "5316e4d61de12368c7c1dfe8ec2e55680ba17497728aadf60873fa185f439b36"
+      "sha256": "104c9ae110841a3c6833dcb6d8ae5c21b3cb8d1d41c9525595649f2ae1bc0c5c"
     }
   }
 }
