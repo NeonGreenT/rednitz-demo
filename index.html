@@ -2,17 +2,17 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Rednitzhembach / Schwabach 3D Map</title>
   <link rel="icon" href="data:," />
-  <script type="module" crossorigin src="./assets/index-BbBUbFEJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C-cImZQw.css">
+  <script type="module" crossorigin src="./assets/index-CnwsT6iI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BKBTOsqd.css">
 </head>
-<body>
+<body class="starting">
   <div id="app"></div>
 
   <!-- Loading Overlay -->
-  <div id="loading">
+  <div id="loading" aria-busy="true">
     <div id="loading-carousel" class="loading-carousel" aria-hidden="true">
       <div class="loading-bg-slide" data-layer="0"></div>
       <div class="loading-bg-slide" data-layer="1"></div>
@@ -21,9 +21,10 @@
     <div class="loading-box">
       <div class="loading-box-head">
         <h2>Rednitzhembach 3D</h2>
-        <p id="loading-status">Lade Kartendaten...</p>
+        <p id="loading-status" role="status">Lade Kartendaten...</p>
       </div>
       <div class="progress-track"><div id="loading-bar" class="progress-bar"></div></div>
+      <p class="loading-hint">Wir bereiten die ganze Startszene vor. Sobald sie flüssig läuft, kannst du losgehen.</p>
     </div>
   </div>
 
@@ -33,7 +34,7 @@
       <h1>Rednitzhembach 3D Map</h1>
       <p class="subtitle">Bayern OpenData (LoD2 + DGM1) &amp; OpenStreetMap</p>
       <div id="app-version-start" class="app-version-start"></div>
-      <button id="btn-play">Klicken zum Starten (FPS / Fly)</button>
+      <button id="btn-play" disabled>Klicken zum Starten (FPS / Fly)</button>
       <div class="controls-grid">
         <div><b>W A S D</b> Bewegen</div>
         <div><b>Maus</b> Umschauen</div>
@@ -101,6 +102,9 @@
         </div>
         <button id="map-modal-close" class="info-close" title="Schließen [Tab / ESC]">×</button>
       </div>
+      <details id="map-options" class="map-options" open>
+      <summary>Karten &amp; Overlays <span>Ansicht anpassen</span></summary>
+      <div class="map-option-content">
       <div id="map-basemaps" class="map-basemaps"></div>
       <div class="map-overlays">
         <span class="map-ov-label">Overlays:</span>
@@ -112,16 +116,19 @@
         <label><input type="checkbox" data-ov="flood" /> 🌊 Hochwasser (HQ100)</label>
         <label><input type="checkbox" data-ov="wiki" /> 📖 Wikipedia-Orte</label>
       </div>
+      </div>
+      </details>
       <div class="map-stage">
         <canvas id="map-modal-canvas"></canvas>
         <div class="map-fab">
           <button id="map-zoom-in" title="Hineinzoomen">+</button>
           <button id="map-zoom-out" title="Herauszoomen">−</button>
           <button id="map-center-btn" title="Auf meine Position zentrieren">⌖</button>
+          <button id="map-fit-btn" title="Gesamte Karte anzeigen" aria-label="Gesamte Karte anzeigen">⛶</button>
         </div>
       </div>
       <div class="map-footer">
-        <div id="map-status" class="map-status">Klick auf die Karte setzt ein Ziel · Doppelklick teleportiert.</div>
+        <div id="map-status" class="map-status">Karte verschieben oder zoomen · Tippen setzt ein Ziel.</div>
         <div class="map-footer-actions">
           <div class="map-route-modes" title="Routenmodus">
             <button class="map-rm-btn active" data-rm="foot">🚶 Fuß</button>
