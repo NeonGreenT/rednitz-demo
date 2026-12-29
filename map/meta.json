@@ -509,5 +509,9 @@
     "manifest": "buildings/manifest.json",
     "roofCollision": "buildings/roof-collision-e1ff9d146574b28d.bin.gz"
   },
-  "roadTerrainVersion": 1
+  "roadTerrainVersion": 1,
+  "jsonGzip": {
+    "roads.json": "roads-b4b029a11ff4ea68.json.gz",
+    "roofdetail.json": "roofdetail-3848a0fa96bb25c1.json.gz"
+  }
 }
