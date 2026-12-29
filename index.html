@@ -7,8 +7,8 @@
   <link rel="icon" href="data:," />
   <link rel="preload" href="./map/meta.json" as="fetch" crossorigin />
   <link rel="preload" href="./places-info.json" as="fetch" crossorigin />
-  <script type="module" crossorigin src="./assets/index-X8dT51BA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Br4_yu1o.css">
+  <script type="module" crossorigin src="./assets/index-DavsooXV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index--RGq1YXE.css">
 </head>
 <body class="starting">
   <div id="app"></div>
@@ -46,6 +46,10 @@
           <button id="mp-training" class="mp-primary mp-secondary" type="button" disabled>Lokales Training starten</button>
         </div>
         <p id="mp-connection-message" class="mp-message" aria-live="polite">Du spielst gerade alleine.</p>
+        <div class="mp-microphone">
+          <button id="mp-mic-enable" class="mp-primary mp-secondary" type="button" disabled>Mikrofon freigeben</button>
+          <p id="mp-mic-help" class="mp-message" role="status">Nach dem Beitritt hier freigeben. Gesendet wird nur beim Halten von B / „Sprechen“.</p>
+        </div>
         <fieldset id="mp-loadout" disabled>
           <legend>Ausrüstung <span>Im Menü auswählen oder im Spiel Q drücken</span></legend>
           <div class="mp-weapons" role="group" aria-label="Waffe auswählen">
@@ -62,7 +66,7 @@
         </fieldset>
         <div class="mp-controls mp-pc-help"><span><kbd>Q</kbd> Waffe ziehen / wechseln</span><span><kbd>Linksklick</kbd> Feuern</span><span><kbd>B halten</kbd> Sprechen</span><span><kbd>F</kbd> Ein- / aussteigen</span></div>
         <p class="mp-touch-help">Im Spiel: „Waffe“ wechselt die Ausrüstung. „Feuer“ und „Sprechen“ gedrückt halten. Über ☰ kommst du zurück ins Menü.</p>
-        <p class="mp-footnote">Echte Ortszeit &amp; Live-Wetter gelten für alle. Mikrofonfreigabe erst beim Sprechen.</p>
+        <p class="mp-footnote">Echte Ortszeit &amp; Live-Wetter gelten für alle. Mikrofonfreigabe per Button oder beim ersten Sprechen.</p>
       </section>
       <div class="controls-grid">
         <div><b>W A S D</b> Bewegen</div>
@@ -79,6 +83,7 @@
         <div><b>ESC</b> Maus freigeben</div>
       </div>
       <p class="credit"><a href="credits.html" target="_blank" rel="noopener">Alle Quellen und Lizenzen</a></p>
+      <p class="credit">3D-Modelle · <a href="https://sketchfab.com/3d-models/1c279385747d413dbcddebe1a24151e8" target="_blank" rel="noopener">MP7A2 von austincford</a> und <a href="https://sketchfab.com/3d-models/5243ac034391491f9a47f797ea212afe" target="_blank" rel="noopener">RPG-7 von TastyTony</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, für WebGL bearbeitet.</p>
       <p class="credit">P90-Modell: <a href="https://quaternius.com/packs/animatedguns.html" target="_blank" rel="noopener">Quaternius (CC0)</a> · Schussaufnahmen: <a href="https://opengameart.org/content/chaingun-pistol-rifle-shotgun-shots" target="_blank" rel="noopener">Michel Baradari (CC BY 3.0)</a>; kurze Ausschnitte und Tonhöhenvariation.</p>
       <p class="credit">Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0) &amp; © OpenStreetMap-Mitwirkende</p>
       <p class="credit">Fotofassaden (entzerrt, retuschiert): Ev. Kirche nach Fotos von <a href="https://commons.wikimedia.org/wiki/File:Ev_kirche_Rednitzhembach_20110705-01.JPG" target="_blank" rel="noopener">Hans A. Rosbach</a>, Bearbeitung ebenfalls <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; Rother Str. und Wilhelm-Drescher-Str. nach <a href="https://commons.wikimedia.org/wiki/Category:Rednitzhembach" target="_blank" rel="noopener">Wikimedia Commons</a>: Micha Krause (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Bearbeitung ebenso), Flodur63 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), Kd6=dra (CC0). Baudenkmäler nachmodelliert nach Fotos auf Wikimedia Commons (u. a. Micha Krause, Kd6=dra, Schübel, WMguegafue, Matthias Rex). Texturen &amp; Himmel: Poly Haven (CC0). Bäume: ez-tree (MIT)</p>

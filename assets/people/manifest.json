@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-26T20:06:24.440Z",
-  "note": "Staged open-licensed Personen (MIT, Microsoft Rocketbox) – bereit fuer spaetere Platzierung.",
+  "note": "Microsoft Rocketbox (MIT) und weitere offen lizenzierte Modelle. Details je Datei.",
   "models": [
     {
       "file": "mann_alltag_1.glb",
@@ -15,6 +15,42 @@
       "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/male-adult-02/male-adult-02.glb"
     },
     {
+      "file": "bauarbeiter_1.glb",
+      "id": "construction-male-01",
+      "role": "bau",
+      "label": "Bauarbeiter",
+      "targetHeightM": 1.8,
+      "sizeBytes": 3135428,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/construction-male-01/construction-male-01.glb"
+    },
+    {
+      "file": "frau_alltag_2.glb",
+      "id": "female-adult-09",
+      "role": "alltag",
+      "label": "Passantin 2",
+      "targetHeightM": 1.66,
+      "sizeBytes": 2967424,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/female-adult-09/female-adult-09.glb"
+    },
+    {
+      "file": "mann_alltag_2.glb",
+      "id": "male-adult-07",
+      "role": "alltag",
+      "label": "Passant 2",
+      "targetHeightM": 1.8,
+      "sizeBytes": 2693844,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/male-adult-07/male-adult-07.glb"
+    },
+    {
       "file": "frau_alltag_1.glb",
       "id": "female-adult-03",
       "role": "alltag",
@@ -25,6 +61,42 @@
       "author": "Microsoft Rocketbox",
       "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
       "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/female-adult-03/female-adult-03.glb"
+    },
+    {
+      "file": "frau_alltag_3.glb",
+      "id": "female-adult-13",
+      "role": "alltag",
+      "label": "Alltag",
+      "targetHeightM": 1.75,
+      "sizeBytes": 781564,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/female-adult-13/female-adult-13.glb"
+    },
+    {
+      "file": "mann_alltag_3.glb",
+      "id": "male-adult-08",
+      "role": "alltag",
+      "label": "Alltag",
+      "targetHeightM": 1.75,
+      "sizeBytes": 739624,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/male-adult-08/male-adult-08.glb"
+    },
+    {
+      "file": "jogger_2.glb",
+      "id": "sports-female-02",
+      "role": "sport",
+      "label": "Sportlerin",
+      "targetHeightM": 1.75,
+      "sizeBytes": 709164,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/sports-female-02/sports-female-02.glb"
     }
   ]
 }

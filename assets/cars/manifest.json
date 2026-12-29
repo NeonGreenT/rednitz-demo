@@ -343,5 +343,71 @@
       "sourceName": "BMW X1",
       "sourceUrl": "https://sketchfab.com/3d-models/302b32456b054dbdb5b72a08aca2bb80"
     }
+  },
+  {
+    "id": "audi-a4",
+    "brand": "Audi",
+    "model": "A4",
+    "category": "sedan",
+    "file": "audi-a4.glb",
+    "paint": [],
+    "credit": {
+      "author": "Tomaso",
+      "authorUrl": "https://sketchfab.com/Tomasoo",
+      "license": "CC Attribution",
+      "sourceName": "Audi A4 B5.5 Avant",
+      "sourceUrl": "https://sketchfab.com/3d-models/2f6aea1435bd4ad093146c019c8e0fb6"
+    }
+  },
+  {
+    "id": "vw-golf",
+    "brand": "Volkswagen",
+    "model": "Golf GTI",
+    "category": "hatchback",
+    "file": "vw-golf.glb",
+    "paint": [
+      "Meshesuntitleduniqueid1500011Mtl"
+    ],
+    "credit": {
+      "author": "Mona x Supercars",
+      "authorUrl": "https://sketchfab.com/Car2022",
+      "license": "CC Attribution",
+      "sourceName": "Volkswagen Golf 8. GTI (A8)",
+      "sourceUrl": "https://sketchfab.com/3d-models/e87d7c0f8937481db236529beb5ecab7"
+    }
+  },
+  {
+    "id": "volkswagen-tiguan",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "category": "suv",
+    "file": "volkswagen-tiguan.glb",
+    "paint": [
+      "Paint_Color"
+    ],
+    "credit": {
+      "author": "ItsDiyor",
+      "authorUrl": "https://sketchfab.com/ItsDiyor",
+      "license": "CC Attribution",
+      "sourceName": "Volkswagen Tiguan 2020",
+      "sourceUrl": "https://sketchfab.com/3d-models/fc46a721e21440a2a641750007942a13"
+    }
+  },
+  {
+    "id": "vw-transporter",
+    "brand": "Volkswagen",
+    "model": "Transporter T1",
+    "category": "van",
+    "file": "vw-transporter.glb",
+    "paint": [
+      "Blue_Car_Paint"
+    ],
+    "credit": {
+      "author": "Render at Night",
+      "authorUrl": "https://sketchfab.com/Render_at_Night",
+      "license": "CC Attribution",
+      "sourceName": "Volkswagen Transporter T1 - Panel Van",
+      "sourceUrl": "https://sketchfab.com/3d-models/882d41cabe7644a6b53d6760282bf2eb"
+    }
   }
 ]

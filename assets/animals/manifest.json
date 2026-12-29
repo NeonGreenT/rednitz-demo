@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-26T15:17:28.344Z",
-  "note": "Realistische, offen lizenzierte 3D-Tiermodelle (GLB) fuer Rednitzhembach – noch nicht in die 3D-Szene eingebunden.",
+  "note": "Microsoft Rocketbox (MIT) und weitere offen lizenzierte Modelle. Details je Datei.",
   "models": [
     {
       "file": "katze_getigert.glb",
@@ -340,6 +340,78 @@
       "author": "Microsoft Rocketbox",
       "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
       "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/goat-brown-01/goat-brown-01.glb"
+    },
+    {
+      "file": "esel.glb",
+      "id": "donkey-grey-01",
+      "species": "esel",
+      "label": "Grauer Esel",
+      "targetHeightM": 1.45,
+      "sizeBytes": 458600,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/donkey-grey-01/donkey-grey-01.glb"
+    },
+    {
+      "file": "ziege_weiss.glb",
+      "id": "goat-white-01",
+      "species": "ziege_weiss",
+      "label": "Weiße Ziege",
+      "targetHeightM": 0.82,
+      "sizeBytes": 636056,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/goat-white-01/goat-white-01.glb"
+    },
+    {
+      "file": "hahn.glb",
+      "id": "bird-rooster-brown-01",
+      "species": "hahn",
+      "label": "Hahn",
+      "targetHeightM": 0.48,
+      "sizeBytes": 157640,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/bird-rooster-brown-01/bird-rooster-brown-01.glb"
+    },
+    {
+      "file": "stockente.glb",
+      "id": "bird-duck-female-01",
+      "species": "stockente",
+      "label": "Stockente",
+      "targetHeightM": 0.34,
+      "sizeBytes": 220804,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/bird-duck-female-01/bird-duck-female-01.glb"
+    },
+    {
+      "file": "erpel.glb",
+      "id": "bird-duck-male-01",
+      "species": "erpel",
+      "label": "Stockente (Erpel)",
+      "targetHeightM": 0.36,
+      "sizeBytes": 151720,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/bird-duck-male-01/bird-duck-male-01.glb"
+    },
+    {
+      "file": "graugans.glb",
+      "id": "bird-goose-grey-01",
+      "species": "graugans",
+      "label": "Graugans",
+      "targetHeightM": 0.66,
+      "sizeBytes": 175096,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/bird-goose-grey-01/bird-goose-grey-01.glb"
     }
   ]
 }
