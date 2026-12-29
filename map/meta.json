@@ -507,7 +507,7 @@
   "heightFile": "heights-roads-ae9e991e0b748380.bin",
   "buildingStream": {
     "manifest": "buildings/manifest.json",
-    "roofCollision": "buildings/roof-collision-e1ff9d146574b28d.bin.gz"
+    "roofCollision": "buildings/roof-collision-fb2bf5e0eea8f2e3.bin.gz"
   },
   "roadTerrainVersion": 1,
   "jsonGzip": {
