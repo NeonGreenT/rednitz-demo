@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-26T20:06:24.440Z",
+  "note": "Staged open-licensed Personen (MIT, Microsoft Rocketbox) – bereit fuer spaetere Platzierung.",
+  "models": [
+    {
+      "file": "mann_alltag_1.glb",
+      "id": "male-adult-02",
+      "role": "alltag",
+      "label": "Passant 1",
+      "targetHeightM": 1.78,
+      "sizeBytes": 2286988,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/male-adult-02/male-adult-02.glb"
+    },
+    {
+      "file": "frau_alltag_1.glb",
+      "id": "female-adult-03",
+      "role": "alltag",
+      "label": "Passantin 1",
+      "targetHeightM": 1.68,
+      "sizeBytes": 2823780,
+      "license": "MIT",
+      "author": "Microsoft Rocketbox",
+      "sourceRepo": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb",
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/rocketbox-avatars-glb/resolve/main/objects/female-adult-03/female-adult-03.glb"
+    }
+  ]
+}

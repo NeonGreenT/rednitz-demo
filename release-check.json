@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sourceCommit": "9a86c32",
-  "checkedAt": "2026-12-29T00:57:44.599Z",
+  "sourceCommit": "05cdc2c",
+  "checkedAt": "2026-12-29T13:00:54.408Z",
   "checks": {
     "crossings": true,
     "pc": true,
@@ -9,16 +9,16 @@
   },
   "browsers": {
     "pc": {
-      "readyMs": 103119,
-      "frames": 645,
-      "drawCalls": 822,
-      "triangles": 9935506,
-      "fps": 29.02238632205881,
+      "readyMs": 54170,
+      "frames": 1320,
+      "drawCalls": 680,
+      "triangles": 7836399,
+      "fps": 68.4988514166032,
       "heap": {
-        "usedSize": 362270452,
-        "totalSize": 416526336,
-        "embedderHeapUsedSize": 70321512,
-        "backingStorageSize": 743960792
+        "usedSize": 369811864,
+        "totalSize": 468430848,
+        "embedderHeapUsedSize": 70677344,
+        "backingStorageSize": 760108433
       },
       "detailLevel": 3,
       "pixelRatio": 0.85,
@@ -27,10 +27,17 @@
         19.1300048828125,
         40
       ],
+      "training": {
+        "bots": 3,
+        "models": 3,
+        "weapon": "smg",
+        "pointerLockUsed": false,
+        "passed": true
+      },
       "startup": {
         "earlyUI": false,
-        "frames": 38,
-        "maxGapMs": 187.60000000000582,
+        "frames": 130,
+        "maxGapMs": 215.40000000000146,
         "lateModels": 0
       },
       "map": {
@@ -40,16 +47,16 @@
       "passed": true
     },
     "mobile": {
-      "readyMs": 43838,
-      "frames": 677,
-      "drawCalls": 1146,
-      "triangles": 8348785,
-      "fps": 18.22851934708758,
+      "readyMs": 37264,
+      "frames": 1447,
+      "drawCalls": 992,
+      "triangles": 7015867,
+      "fps": 63.54756124839976,
       "heap": {
-        "usedSize": 349772456,
-        "totalSize": 483061760,
-        "embedderHeapUsedSize": 67818624,
-        "backingStorageSize": 1270132820
+        "usedSize": 361257888,
+        "totalSize": 447369216,
+        "embedderHeapUsedSize": 65815712,
+        "backingStorageSize": 1020957160
       },
       "detailLevel": 3,
       "pixelRatio": 1,
@@ -58,10 +65,17 @@
         19.1300048828125,
         40
       ],
+      "training": {
+        "bots": 3,
+        "models": 3,
+        "weapon": "smg",
+        "pointerLockUsed": false,
+        "passed": true
+      },
       "startup": {
         "earlyUI": false,
-        "frames": 107,
-        "maxGapMs": 131.79999999999563,
+        "frames": 212,
+        "maxGapMs": 152.89999999999418,
         "lateModels": 0
       },
       "map": {
@@ -199,6 +213,18 @@
     "assets/audio/kohlmeise.mp3": {
       "bytes": 60958,
       "sha256": "205d3ee34360ee05765c1df40b3ea0c970022e2d14b0ff07b0bdbd65c755049c"
+    },
+    "assets/audio/weapons/LICENSE.md": {
+      "bytes": 504,
+      "sha256": "fec7d29f7a893d17b70089ab7921620ba07a7576d6bdfe052514c802822dd291"
+    },
+    "assets/audio/weapons/original-license.txt": {
+      "bytes": 143,
+      "sha256": "fb12257e50dbe26e8f6981f34dc6cb1cd364a275b0bad1c490fb93d0f7699b98"
+    },
+    "assets/audio/weapons/rifle.wav": {
+      "bytes": 336800,
+      "sha256": "6324903225b5637f1187fd93cfbcb0f359394b8c1f7881273ffe740d51a5b98f"
     },
     "assets/cars/audi-a3.glb": {
       "bytes": 910804,
@@ -420,13 +446,13 @@
       "bytes": 1048884,
       "sha256": "11c34373a13b8c9e1ff1c675967b2859f2a98008092b5a0c82e853f937190031"
     },
-    "assets/environment-CWa_mNhG.js": {
-      "bytes": 463006,
-      "sha256": "101d6b9f619974fc8b66f445880e068ebc9586d02595e681a462868d9410035a"
+    "assets/environment-lo6sNaQx.js": {
+      "bytes": 463680,
+      "sha256": "15f4ac6b6765c50d1cd5f5cad0c04c45b9823ab5b386b6edaf5e61e9f013656a"
     },
-    "assets/ez-tree.es-Ct15jxDx.js": {
+    "assets/ez-tree.es-B-BYnSvH.js": {
       "bytes": 3998381,
-      "sha256": "998fe83f6e735c1f925037aaa921e1438fe17024932b1a6a3104f129d7145716"
+      "sha256": "d34265881eae4f0bb520deb450ddddd547257e387ef8a039495e8fb641e0b1d6"
     },
     "assets/facades/kirche_chor_s.jpg": {
       "bytes": 260355,
@@ -512,17 +538,17 @@
       "bytes": 116712,
       "sha256": "478b075b809b7d4afb36ea5d86419acc652c90f9829c190c0f41c1cae0c7e715"
     },
-    "assets/geometryWarmup-D-rF9zKq.js": {
+    "assets/geometryWarmup-CtEW83m-.js": {
       "bytes": 1310,
-      "sha256": "b4f48b57528be428cc974c902d31f3757c5857b6e96e499783504bbb250e3736"
+      "sha256": "49925946d3eadf49aaa9f0070f49be7d9017d7c01f2d87894fe59567f29b06b7"
     },
-    "assets/index-BKBTOsqd.css": {
-      "bytes": 19775,
-      "sha256": "b642da49dbc0c19f53a79136bc07112677054dcda70a45f01a51e193d2be0bdd"
+    "assets/index-Br4_yu1o.css": {
+      "bytes": 25791,
+      "sha256": "c49e3f7f59c3a518453a8f2a8bcfc9bc1cebd1aa2aa944fbcea382739be67cfe"
     },
-    "assets/index-dVTzQJ7Z.js": {
-      "bytes": 1800914,
-      "sha256": "4e6cd1abc32d1b38e7b0366f0ac2cdbe091ec561775e3a1140125f28d1b178a3"
+    "assets/index-X8dT51BA.js": {
+      "bytes": 1827654,
+      "sha256": "e1232a1c9b2eed1d424d37ff546d5e0cebe4496b12cfb58647ba2d8139707620"
     },
     "assets/loading/01_rednitz_rednitzhembach_st_antonius_hero.webp": {
       "bytes": 196916,
@@ -620,21 +646,49 @@
       "bytes": 1115,
       "sha256": "b5b58b314e82766a2d0b89a4dba8cc9248215ff4e12babcc4a942dbd1b0ef3f6"
     },
-    "assets/mapWorker-BobPXhdE.js": {
+    "assets/mapWorker-Bi4jExPD.js": {
       "bytes": 157228,
-      "sha256": "69067cf315602dfaf7059a80c2d50e63ccfb52e4bd995ee66931316e96522524"
+      "sha256": "61d0118d7c89cfcf46a4709f130e83c0b15300170e65b1eb25124fce43c3e2f0"
     },
-    "assets/perfProfiler-CxAqMY9h.js": {
+    "assets/network-6raUWXAL.js": {
+      "bytes": 159266,
+      "sha256": "ebdac8b0f118b44e5cfc00565fb40630e848c27400936025a5c5065c60a8175d"
+    },
+    "assets/people/frau_alltag_1.glb": {
+      "bytes": 2823780,
+      "sha256": "aac038ce10b3302c84808a356d55e70cf94687d5c6dcb7b77e7db954a9034060"
+    },
+    "assets/people/manifest.json": {
+      "bytes": 1129,
+      "sha256": "e5c64f856bd85cf30ad44024a20089cfbbdad14626bac2c884e166e4e3bc060d"
+    },
+    "assets/people/mann_alltag_1.glb": {
+      "bytes": 2286988,
+      "sha256": "5e301ecbe04761e7b1426dc2045c99240666afc4f6f3af5f53b4ab9222234f6f"
+    },
+    "assets/people/ROCKETBOX-LICENSES.md": {
+      "bytes": 399,
+      "sha256": "8424c5ff2242e1304bb8d1c825261e645dd4864930869b949813ad57dd1145ca"
+    },
+    "assets/people/ROCKETBOX-MIT.txt": {
+      "bytes": 1087,
+      "sha256": "a388bf32e3c2f6b02c30228c0896893c82aa678a00b96614a848e358c6da3a12"
+    },
+    "assets/perfProfiler-Cr8tMeOV.js": {
       "bytes": 12398,
-      "sha256": "a44b98923e6a60df31092407baa26c474a5d85c2f537336bc7771fae15879985"
+      "sha256": "5ff61332019871ecdf4f7d00136b6fb2445dcace235410c3f066274605325642"
     },
-    "assets/perfProfiler-rpNUrWWE.js": {
+    "assets/perfProfiler-lXsKi6qr.js": {
       "bytes": 12763,
-      "sha256": "22a366f01ecfdd5073437091b6549b44cd3e36959da3eb1d969c564998286548"
+      "sha256": "797cf53e1f63be7b83ebb8d975cbd0e147fdf8cc4ee2b840861ab6d0d3ee613c"
     },
     "assets/satellites.json": {
       "bytes": 24015,
       "sha256": "170c88fff05f63595d99b6badbec3d894b44d54585a28c2b8b35f0b15bd1f800"
+    },
+    "assets/session-9VJRR-Ka.js": {
+      "bytes": 42026,
+      "sha256": "e856099dfa5375260f163df0cf3cc0b5ec25d04d67d83aef323360f8cad71286"
     },
     "assets/sky_1k.hdr": {
       "bytes": 1435119,
@@ -644,9 +698,9 @@
       "bytes": 2141108,
       "sha256": "2d655a01208f448818b714a6a3842b0bd8b88b01c86eada7d0aae77afea959fa"
     },
-    "assets/staticInstanceBatches-sP3iQplM.js": {
+    "assets/staticInstanceBatches-BtlPEsrL.js": {
       "bytes": 2400,
-      "sha256": "4fd32128b008e40a47abfc9d9cd8fe34da84e285ea49895bd3f0dd16f68117e5"
+      "sha256": "18df78257ce82dfea37be7185456852c3e6c166db178851561f41ae31c3b78c4"
     },
     "assets/tex/asphalt_col.jpg": {
       "bytes": 2441637,
@@ -744,6 +798,14 @@
       "bytes": 795613,
       "sha256": "c7af0892690fecfd1dbc976206c88abe55c2bcc40ee7800e2b07cd38a4dd7ff2"
     },
+    "assets/weapons/LICENSES.md": {
+      "bytes": 676,
+      "sha256": "5c4ad440b217436aebc4c2eef509c38f2c8c06cd7d92c826b6e67a5c3b987a7c"
+    },
+    "assets/weapons/p90.glb": {
+      "bytes": 111416,
+      "sha256": "4cf14b0f412971b6e09e5815f80f193b5466c63b85b765556807d598a38535f1"
+    },
     "basis/basis_transcoder.js": {
       "bytes": 57529,
       "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1"
@@ -753,12 +815,12 @@
       "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
     },
     "credits.html": {
-      "bytes": 12249,
-      "sha256": "34c8c935c2b87a8e51cfc38e696c76a484f3be342da4208dc5a8d955fb787833"
+      "bytes": 12596,
+      "sha256": "f806c3de008b29db9b23ae9fbf764675d1910f49d61f7b44df4d3d40749a1c24"
     },
     "index.html": {
-      "bytes": 8317,
-      "sha256": "76ed1030cdcdfbb34cd3126f2c5dd498b800cf8e5726f13d87673636e30ee481"
+      "bytes": 12617,
+      "sha256": "f4b84ea6145d7de9f513a2cdc644f89ff21f358d8d58b05557bb7a916d267047"
     },
     "infra.json": {
       "bytes": 76981,
@@ -1606,7 +1668,7 @@
     },
     "map/buildings/manifest.json": {
       "bytes": 32051,
-      "sha256": "876fe4c6099cc424700c1c99d97b04cf7a33dc043d1c0c71552ab8ca5ac1e0c6"
+      "sha256": "4364fea477d489ff6942720627d813e0ed7d9a38bba9523d0485b4dd5887c633"
     },
     "map/buildings/roof-collision-e1ff9d146574b28d.bin.gz": {
       "bytes": 3204243,
@@ -3114,7 +3176,7 @@
     },
     "version.json": {
       "bytes": 55,
-      "sha256": "9e10e9d8d2a8a339f932cb961e927b667b8902bffe55d57936761b0dd880180a"
+      "sha256": "f49bcb02d80d7979e703e1a2c0ef30ce4ed85e7f4b0e25280c8351c63fe03bb0"
     }
   }
 }

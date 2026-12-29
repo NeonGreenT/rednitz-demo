@@ -6,9 +6,9 @@
   <title>Rednitzhembach / Schwabach 3D Map</title>
   <link rel="icon" href="data:," />
   <link rel="preload" href="./map/meta.json" as="fetch" crossorigin />
-  <link rel="preload" href="./places-info.json" as="fetch" crossorigin />
-  <script type="module" crossorigin src="./assets/index-dVTzQJ7Z.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BKBTOsqd.css">
+  <link rel="preload" href="./places-info.json" as="fetch" crossorigin />
+  <script type="module" crossorigin src="./assets/index-X8dT51BA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Br4_yu1o.css">
 </head>
 <body class="starting">
   <div id="app"></div>
@@ -37,11 +37,39 @@
       <p class="subtitle">Bayern OpenData (LoD2 + DGM1) &amp; OpenStreetMap</p>
       <div id="app-version-start" class="app-version-start"></div>
       <button id="btn-play" disabled>Klicken zum Starten (FPS / Fly)</button>
+      <section id="multiplayer-menu" class="mp-menu" aria-labelledby="mp-title">
+        <div class="mp-menu-heading"><h2 id="mp-title">Multiplayer</h2><span id="mp-menu-status" role="status">Nicht verbunden</span></div>
+        <p>Gemeinsam durch Rednitzhembach. Beitreten und anschließend mit „Weiter“ ins Spiel.</p>
+        <div class="mp-join-row">
+          <label for="mp-nickname">Dein Spitzname<input id="mp-nickname" maxlength="24" autocomplete="nickname" placeholder="Spitzname" /></label>
+          <button id="mp-connect" class="mp-primary" type="button" disabled>Multiplayer beitreten</button>
+          <button id="mp-training" class="mp-primary mp-secondary" type="button" disabled>Lokales Training starten</button>
+        </div>
+        <p id="mp-connection-message" class="mp-message" aria-live="polite">Du spielst gerade alleine.</p>
+        <fieldset id="mp-loadout" disabled>
+          <legend>Ausrüstung <span>Im Menü auswählen oder im Spiel Q drücken</span></legend>
+          <div class="mp-weapons" role="group" aria-label="Waffe auswählen">
+            <button type="button" data-mp-weapon="off" aria-pressed="true"><strong>Ohne Waffe</strong><small>Erkunden</small></button>
+            <button type="button" data-mp-weapon="smg" aria-pressed="false"><strong>SMG</strong><small>Schnellfeuer</small></button>
+            <button type="button" data-mp-weapon="rocket" aria-pressed="false"><strong>Raketen<wbr>werfer</strong><small>Flächenschaden</small></button>
+          </div>
+          <p id="mp-loadout-help" class="mp-message">Nach dem Beitritt kannst du eine Waffe ziehen.</p>
+        </fieldset>
+        <fieldset id="mp-bots" disabled>
+          <legend>Lokale Test-Bots <span>Nur du siehst diese Trainingsgegner</span></legend>
+          <div class="mp-bot-row"><label>Verhalten <select id="mp-bot-mode"><option value="idle">Stillstehen</option><option value="patrol" selected>Patrouillieren</option><option value="fight">Gegenfeuer</option></select></label><button id="mp-bot-add" type="button">+ 3 Bots</button><button id="mp-bot-clear" type="button">Entfernen</button></div>
+          <p id="mp-bot-status" class="mp-message" aria-live="polite">0 / 8 Bots · 100 HP · Respawn nach 3 s</p>
+        </fieldset>
+        <div class="mp-controls mp-pc-help"><span><kbd>Q</kbd> Waffe ziehen / wechseln</span><span><kbd>Linksklick</kbd> Feuern</span><span><kbd>B halten</kbd> Sprechen</span><span><kbd>F</kbd> Ein- / aussteigen</span></div>
+        <p class="mp-touch-help">Im Spiel: „Waffe“ wechselt die Ausrüstung. „Feuer“ und „Sprechen“ gedrückt halten. Über ☰ kommst du zurück ins Menü.</p>
+        <p class="mp-footnote">Echte Ortszeit &amp; Live-Wetter gelten für alle. Mikrofonfreigabe erst beim Sprechen.</p>
+      </section>
       <div class="controls-grid">
         <div><b>W A S D</b> Bewegen</div>
         <div><b>Maus</b> Umschauen</div>
         <div><b>Shift</b> Sprint / Schnell</div>
-        <div><b>Space</b> Springen / Hoch</div>
+        <div><b>Space</b> Springen / Kante greifen</div>
+        <div><b>Space / W</b> Hochziehen · S: loslassen</div>
         <div><b>F</b> FPS ↔ Flugmodus</div>
         <div><b>Mausrad</b> Flugtempo</div>
         <div><b>1–9</b> Schnell-Teleport</div>
@@ -51,6 +79,7 @@
         <div><b>ESC</b> Maus freigeben</div>
       </div>
       <p class="credit"><a href="credits.html" target="_blank" rel="noopener">Alle Quellen und Lizenzen</a></p>
+      <p class="credit">P90-Modell: <a href="https://quaternius.com/packs/animatedguns.html" target="_blank" rel="noopener">Quaternius (CC0)</a> · Schussaufnahmen: <a href="https://opengameart.org/content/chaingun-pistol-rifle-shotgun-shots" target="_blank" rel="noopener">Michel Baradari (CC BY 3.0)</a>; kurze Ausschnitte und Tonhöhenvariation.</p>
       <p class="credit">Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0) &amp; © OpenStreetMap-Mitwirkende</p>
       <p class="credit">Fotofassaden (entzerrt, retuschiert): Ev. Kirche nach Fotos von <a href="https://commons.wikimedia.org/wiki/File:Ev_kirche_Rednitzhembach_20110705-01.JPG" target="_blank" rel="noopener">Hans A. Rosbach</a>, Bearbeitung ebenfalls <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; Rother Str. und Wilhelm-Drescher-Str. nach <a href="https://commons.wikimedia.org/wiki/Category:Rednitzhembach" target="_blank" rel="noopener">Wikimedia Commons</a>: Micha Krause (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Bearbeitung ebenso), Flodur63 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), Kd6=dra (CC0). Baudenkmäler nachmodelliert nach Fotos auf Wikimedia Commons (u. a. Micha Krause, Kd6=dra, Schübel, WMguegafue, Matthias Rex). Texturen &amp; Himmel: Poly Haven (CC0). Bäume: ez-tree (MIT)</p>
     </div>
@@ -68,12 +97,22 @@
         <div id="hud-place" class="hud-place hidden"></div>
       </div>
       <div id="hud-info" class="hud-text">Höhe: -- m ü. NN | FPS: --</div>
+      <div id="mp-online-badge" class="mp-online-badge hidden">● <span id="mp-online-count">1 online</span> <span>· ESC Menü</span></div>
       <div id="hud-hint" class="hud-sub">[F] Flugmodus · [Tab] Karte · [P] Foto · [E] Info · [1-9] Teleport</div>
     </div>
     <div class="hud-top-right">
       <canvas id="minimap" width="180" height="180"></canvas>
       <div id="teleport-bar" class="teleport-bar"></div>
     </div>
+    <div id="mp-combat-hud" class="mp-combat-hud hidden" aria-label="Multiplayer-Spielstatus">
+      <div class="mp-hud-top"><span id="mp-hp">100 HP</span><span id="mp-voice" data-state="muted">Mikro aus · B halten</span></div>
+      <progress id="mp-health" max="100" value="100" aria-label="Lebenspunkte"></progress>
+      <div class="mp-hud-weapon"><strong id="mp-weapon-name">Ohne Waffe</strong><kbd>Q</kbd></div>
+      <div id="mp-weapon-hint" class="mp-weapon-hint">Q drücken, um die SMG zu ziehen</div>
+      <div id="mp-seat-status" class="mp-seat-status"></div>
+    </div>
+    <div id="traversal-hint" class="traversal-hint hidden" role="status"></div>
+    <div id="mp-hitmarker" class="mp-hitmarker" hidden aria-hidden="true">×</div>
     <div id="hud-version" class="hud-version"></div>
   </div>
 
@@ -146,6 +185,6 @@
       <div id="map-credit" class="map-credit"></div>
     </div>
   </div>
-
+
 </body>
 </html>
