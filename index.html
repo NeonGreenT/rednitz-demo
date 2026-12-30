@@ -7,8 +7,8 @@
   <link rel="icon" href="data:," />
   <link rel="preload" href="./map/meta.json" as="fetch" crossorigin />
   <link rel="preload" href="./places-info.json" as="fetch" crossorigin />
-  <script type="module" crossorigin src="./assets/index-CJzioaz_.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index--RGq1YXE.css">
+  <script type="module" crossorigin src="./assets/index-Bj3cH1Nw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-MzKvbO9o.css">
 </head>
 <body class="starting">
   <div id="app"></div>
@@ -48,14 +48,38 @@
         <p id="mp-connection-message" class="mp-message" aria-live="polite">Du spielst gerade alleine.</p>
         <div class="mp-microphone">
           <button id="mp-mic-enable" class="mp-primary mp-secondary" type="button" disabled>Mikrofon freigeben</button>
-          <p id="mp-mic-help" class="mp-message" role="status">Nach dem Beitritt hier freigeben. Gesendet wird nur beim Halten von B / „Sprechen“.</p>
+          <div class="mp-voice-options">
+            <label for="mp-mic-mode">Mikrofon-Modus
+              <select id="mp-mic-mode" disabled>
+                <option value="ptt">Push-to-Talk (B)</option>
+                <option value="open">Dauerhaft an (Open Mic)</option>
+              </select>
+            </label>
+            <label for="mp-voice-range">Sprechweite
+              <select id="mp-voice-range" disabled>
+                <option value="proximity">Proximity (Nähe)</option>
+                <option value="global">Global (Alle)</option>
+              </select>
+            </label>
+            <label for="mp-map-vis">Auf Karte sichtbar
+              <select id="mp-map-vis">
+                <option value="always">Immer (Global)</option>
+                <option value="actions">Nur bei Aktionen</option>
+              </select>
+            </label>
+          </div>
+          <p id="mp-mic-help" class="mp-message" role="status">Nach dem Beitritt hier freigeben. Push-to-Talk (B) oder dauerhaft an wählbar.</p>
         </div>
-        <fieldset id="mp-loadout" disabled>
-          <legend>Ausrüstung <span>Im Menü auswählen oder im Spiel Q drücken</span></legend>
+        <fieldset id="mp-loadout">
+          <legend>Ausrüstung <span>Im Menü auswählen oder im Spiel Q drücken (auch im Singleplayer)</span></legend>
           <div class="mp-weapons" role="group" aria-label="Waffe auswählen">
             <button type="button" data-mp-weapon="off" aria-pressed="true"><strong>Ohne Waffe</strong><small>Erkunden</small></button>
             <button type="button" data-mp-weapon="smg" aria-pressed="false"><strong>SMG</strong><small>Schnellfeuer</small></button>
             <button type="button" data-mp-weapon="rocket" aria-pressed="false"><strong>Raketen<wbr>werfer</strong><small>Flächenschaden</small></button>
+            <button type="button" data-mp-weapon="sniper" aria-pressed="false"><strong>Sniper</strong><small>Rechtsklick: Zoom</small></button>
+            <button type="button" data-mp-weapon="grapple" aria-pressed="false"><strong>Grappling-Hook</strong><small>Schwingen</small></button>
+            <button type="button" data-mp-weapon="flashlight" aria-pressed="false"><strong>Maglite</strong><small>Taschenlampe</small></button>
+            <button type="button" data-mp-weapon="teleport" aria-pressed="false"><strong>Teleport-Stab</strong><small>Im Flug</small></button>
           </div>
           <p id="mp-loadout-help" class="mp-message">Nach dem Beitritt kannst du eine Waffe ziehen.</p>
         </fieldset>
@@ -116,8 +140,22 @@
       <div id="mp-weapon-hint" class="mp-weapon-hint">Q drücken, um die SMG zu ziehen</div>
       <div id="mp-seat-status" class="mp-seat-status"></div>
     </div>
+    <div id="mp-ticker" class="mp-ticker hidden" aria-live="polite" aria-label="Live-Ereignisse"></div>
+    <div id="mp-chat" class="mp-chat hidden" aria-label="Globaler Chat">
+      <div id="mp-chat-log" class="mp-chat-log" aria-live="polite"></div>
+      <form id="mp-chat-form" class="mp-chat-form hidden">
+        <input id="mp-chat-input" type="text" maxlength="180" autocomplete="off" placeholder="Nachricht senden … (Enter)" />
+        <button type="submit">Senden</button>
+      </form>
+    </div>
     <div id="traversal-hint" class="traversal-hint hidden" role="status"></div>
     <div id="mp-hitmarker" class="mp-hitmarker" hidden aria-hidden="true">×</div>
+    <div id="mp-scope" class="mp-scope hidden" aria-hidden="true"><div class="mp-scope-ring"></div><span id="mp-scope-zoom" class="mp-scope-zoom">4×</span></div>
+    <div id="mp-ads-reticle" class="mp-ads-reticle hidden" aria-hidden="true"></div>
+    <div id="mp-scoreboard" class="mp-scoreboard hidden" aria-label="Scoreboard">
+      <div class="mp-sb-head"><strong>Scoreboard</strong><span>[O] schließen</span></div>
+      <table><thead><tr><th>#</th><th>Spieler</th><th>Kills</th><th>Tode</th></tr></thead><tbody id="mp-sb-body"></tbody></table>
+    </div>
     <div id="hud-version" class="hud-version"></div>
   </div>
 
