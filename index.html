@@ -7,8 +7,8 @@
   <link rel="icon" href="data:," />
   <link rel="preload" href="./map/meta.json" as="fetch" crossorigin />
   <link rel="preload" href="./places-info.json" as="fetch" crossorigin />
-  <script type="module" crossorigin src="./assets/index-Bj3cH1Nw.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-MzKvbO9o.css">
+  <script type="module" crossorigin src="./assets/index-uk9FzR7a.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CdOthff8.css">
 </head>
 <body class="starting">
   <div id="app"></div>
@@ -84,28 +84,44 @@
           <p id="mp-loadout-help" class="mp-message">Nach dem Beitritt kannst du eine Waffe ziehen.</p>
         </fieldset>
         <fieldset id="mp-bots" disabled>
-          <legend>Lokale Test-Bots <span>Nur du siehst diese Trainingsgegner</span></legend>
+          <legend>Multiplayer-Bots <span>Im Multiplayer für alle Spieler sichtbar &amp; bekämpfbar</span></legend>
           <div class="mp-bot-row"><label>Verhalten <select id="mp-bot-mode"><option value="idle">Stillstehen</option><option value="patrol" selected>Patrouillieren</option><option value="fight">Gegenfeuer</option></select></label><button id="mp-bot-add" type="button">+ 3 Bots</button><button id="mp-bot-clear" type="button">Entfernen</button></div>
           <p id="mp-bot-status" class="mp-message" aria-live="polite">0 / 8 Bots · 100 HP · Respawn nach 3 s</p>
         </fieldset>
-        <div class="mp-controls mp-pc-help"><span><kbd>Q</kbd> Waffe ziehen / wechseln</span><span><kbd>Linksklick</kbd> Feuern</span><span><kbd>B halten</kbd> Sprechen</span><span><kbd>F</kbd> Ein- / aussteigen</span></div>
-        <p class="mp-touch-help">Im Spiel: „Waffe“ wechselt die Ausrüstung. „Feuer“ und „Sprechen“ gedrückt halten. Über ☰ kommst du zurück ins Menü.</p>
+        <p class="mp-touch-help">Im Spiel: <b>Waffe</b> wechselt Ausrüstung · <b>Feuer</b> &amp; <b>Sprechen</b> gedrückt halten · <b>🎯</b> Zielen/Scope · <b>🔍</b> Zoom-Stufe · <b>💬</b> Chat · <b>☰</b> Menü.</p>
         <p class="mp-footnote">Echte Ortszeit &amp; Live-Wetter gelten für alle. Mikrofonfreigabe per Button oder beim ersten Sprechen.</p>
       </section>
       <div class="controls-grid">
-        <div><b>W A S D</b> Bewegen</div>
-        <div><b>Maus</b> Umschauen</div>
-        <div><b>Shift</b> Sprint / Schnell</div>
-        <div><b>Space</b> Springen / Kante greifen</div>
-        <div><b>Space / W</b> Hochziehen · S: loslassen</div>
-        <div><b>F</b> FPS ↔ Flugmodus</div>
-        <div><b>Mausrad</b> Flugtempo</div>
-        <div><b>1–9</b> Schnell-Teleport</div>
-        <div><b>E</b> Orts- &amp; Denkmalinfo</div>
-        <div><b>Tab</b> Große Karte &amp; Overlays</div>
-        <div><b>P</b> Fotomodus (PNG)</div>
-        <div><b>ESC</b> Maus freigeben</div>
+        <div><b>W A S D / Maus</b> Bewegen &amp; Umschauen</div>
+        <div><b>Shift / Space</b> Sprint / Springen &amp; Auto-Drift</div>
+        <div><b>C / X (Z)</b> Hocke / Hinlegen</div>
+        <div><b>F / L / V</b> Flug &amp; Auto / Licht / Auto-Cam</div>
+        <div><b>1–7 / Q / Rad</b> Waffen &amp; Tools wählen</div>
+        <div><b>Linksklick</b> Feuern / Grappling-Hook</div>
+        <div><b>Rechtsklick</b> Zielen / Scope (+ Rad: Zoom)</div>
+        <div><b>Mittelklick</b> 3D-Ping setzen (5 km)</div>
+        <div><b>Enter / B</b> Globaler Chat / Sprechen</div>
+        <div><b>M / O</b> Große Karte &amp; Navi / Scoreboard</div>
+        <div><b>E / P / T</b> Ortsinfo / Foto / Uhrzeit</div>
+        <div><b>ESC</b> Hauptmenü</div>
       </div>
+      <details class="controller-help" style="margin:8px 0 10px;text-align:left;background:rgba(15,23,42,.55);border:1px solid #334155;border-radius:8px;padding:8px 10px;font-size:.74rem;color:#cbd5e1;">
+        <summary style="cursor:pointer;font-weight:600;color:#7dd3fc;">🎮 Controller-Steuerung (PS, Xbox, Switch &amp; Bluetooth am PC &amp; Handy)</summary>
+        <div class="controls-grid" style="margin-top:8px;padding:6px 0 0;background:transparent;border:0;">
+          <div><b>L-Stick / R-Stick</b> Bewegen / Kamera</div>
+          <div><b>L3</b> Sprinten</div>
+          <div><b>RT / R2</b> Feuern / Gas</div>
+          <div><b>LT / L2</b> Zielen &amp; Scope / Bremse</div>
+          <div><b>A / ×</b> Springen / Auto-Drift</div>
+          <div><b>B / ○</b> Runter fliegen</div>
+          <div><b>X / □</b> Auto / Flugmodus</div>
+          <div><b>Y / △</b> Scoreboard / Auto-Cam</div>
+          <div><b>RB / R1</b> Waffe wechseln</div>
+          <div><b>LB / L1</b> 3D-Ping / Auto-Licht</div>
+          <div><b>D-Pad ↑/↓</b> Sniper-Zoom / Flugtempo</div>
+          <div><b>Select / Share</b> Große Karte</div>
+        </div>
+      </details>
       <p class="credit"><a href="credits.html" target="_blank" rel="noopener">Alle Quellen und Lizenzen</a></p>
       <p class="credit">3D-Modelle · <a href="https://sketchfab.com/3d-models/1c279385747d413dbcddebe1a24151e8" target="_blank" rel="noopener">MP7A2 von austincford</a> und <a href="https://sketchfab.com/3d-models/5243ac034391491f9a47f797ea212afe" target="_blank" rel="noopener">RPG-7 von TastyTony</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, für WebGL bearbeitet.</p>
       <p class="credit">P90-Modell: <a href="https://quaternius.com/packs/animatedguns.html" target="_blank" rel="noopener">Quaternius (CC0)</a> · Schussaufnahmen: <a href="https://opengameart.org/content/chaingun-pistol-rifle-shotgun-shots" target="_blank" rel="noopener">Michel Baradari (CC BY 3.0)</a>; kurze Ausschnitte und Tonhöhenvariation.</p>
@@ -127,11 +143,12 @@
       </div>
       <div id="hud-info" class="hud-text">Höhe: -- m ü. NN | FPS: --</div>
       <div id="mp-online-badge" class="mp-online-badge hidden">● <span id="mp-online-count">1 online</span> <span>· ESC Menü</span></div>
-      <div id="hud-hint" class="hud-sub">[F] Flugmodus · [Tab] Karte · [P] Foto · [E] Info · [1-9] Teleport</div>
+      <div id="hud-hint" class="hud-sub">[F] Flug/Auto · [M] Karte · [1–7] Waffen · [Enter] Chat · [O] Score · [P] Foto · [E] Info</div>
     </div>
     <div class="hud-top-right">
       <canvas id="minimap" width="180" height="180"></canvas>
-      <div id="teleport-bar" class="teleport-bar"></div>
+      <div id="teleport-bar" class="teleport-bar hidden"></div>
+      <div id="mp-ticker" class="mp-ticker hidden" aria-live="polite" aria-label="Live-Ereignisse"></div>
     </div>
     <div id="mp-combat-hud" class="mp-combat-hud hidden" aria-label="Multiplayer-Spielstatus">
       <div class="mp-hud-top"><span id="mp-hp">100 HP</span><span id="mp-voice" data-state="muted">Mikro aus · B halten</span></div>
@@ -140,7 +157,6 @@
       <div id="mp-weapon-hint" class="mp-weapon-hint">Q drücken, um die SMG zu ziehen</div>
       <div id="mp-seat-status" class="mp-seat-status"></div>
     </div>
-    <div id="mp-ticker" class="mp-ticker hidden" aria-live="polite" aria-label="Live-Ereignisse"></div>
     <div id="mp-chat" class="mp-chat hidden" aria-label="Globaler Chat">
       <div id="mp-chat-log" class="mp-chat-log" aria-live="polite"></div>
       <form id="mp-chat-form" class="mp-chat-form hidden">
