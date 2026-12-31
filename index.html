@@ -7,8 +7,8 @@
   <link rel="icon" href="data:," />
   <link rel="preload" href="./map/meta.json" as="fetch" crossorigin />
   <link rel="preload" href="./places-info.json" as="fetch" crossorigin />
-  <script type="module" crossorigin src="./assets/index-B_4NHFxT.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cr_6_1I5.css">
+  <script type="module" crossorigin src="./assets/index-Dyb2lQvl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D4IG936u.css">
 </head>
 <body class="starting">
   <div id="app"></div>
@@ -95,7 +95,7 @@
         <div><b>W A S D / Maus</b> Bewegen &amp; Umschauen</div>
         <div><b>Shift (2× Lock) / Space</b> Sprint &amp; Schnellflug / Springen &amp; Drift</div>
         <div><b>C / X (Y)</b> Hocke &amp; Sinken / Hinlegen</div>
-        <div><b>F / L / V</b> Flug &amp; Auto / Licht / Auto-Cam</div>
+        <div><b>F / L / V</b> Flug &amp; Auto / Licht / Perspektive</div>
         <div><b>1–7 / Q / Rad</b> Waffen &amp; Tools wählen</div>
         <div><b>Linksklick</b> Feuern / Grappling-Hook</div>
         <div><b>Rechtsklick</b> Zielen / Scope (+ Rad: Zoom)</div>
@@ -105,6 +105,39 @@
         <div><b>E / P / T</b> Ortsinfo / Foto / Uhrzeit</div>
         <div><b>ESC</b> Hauptmenü</div>
       </div>
+      <details class="audio-settings" id="esc-audio-settings" style="margin:8px 0 10px;text-align:left;background:rgba(15,23,42,.55);border:1px solid #334155;border-radius:8px;padding:8px 10px;font-size:.76rem;color:#cbd5e1;">
+        <summary style="cursor:pointer;font-weight:600;color:#4ade80;">🔊 Audio-Einstellungen (Gesamt, Umgebung, Fahrzeuge, Waffen, Radio &amp; Sprachchat)</summary>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 14px;margin-top:10px;">
+          <label style="display:flex;flex-direction:column;gap:4px;">
+            <span style="display:flex;justify-content:space-between;align-items:center;"><strong>🔊 Gesamt</strong><span id="esc-vol-master-val" style="font-variant-numeric:tabular-nums;color:#f8fafc;">80 %</span></span>
+            <input id="esc-vol-master" type="range" min="0" max="100" step="1" value="80" style="width:100%;accent-color:#4ade80;cursor:pointer;" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;">
+            <span style="display:flex;justify-content:space-between;align-items:center;"><strong>🌿 Umgebung &amp; Natur</strong><span id="esc-vol-env-val" style="font-variant-numeric:tabular-nums;color:#f8fafc;">100 %</span></span>
+            <input id="esc-vol-env" data-audio-ch="env" type="range" min="0" max="100" step="1" value="100" style="width:100%;accent-color:#38bdf8;cursor:pointer;" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;">
+            <span style="display:flex;justify-content:space-between;align-items:center;"><strong>🚗 Fahrzeuge &amp; Motoren</strong><span id="esc-vol-vehicles-val" style="font-variant-numeric:tabular-nums;color:#f8fafc;">85 %</span></span>
+            <input id="esc-vol-vehicles" data-audio-ch="vehicles" type="range" min="0" max="100" step="1" value="85" style="width:100%;accent-color:#f97316;cursor:pointer;" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;">
+            <span style="display:flex;justify-content:space-between;align-items:center;"><strong>🔫 Waffen &amp; Effekte</strong><span id="esc-vol-weapons-val" style="font-variant-numeric:tabular-nums;color:#f8fafc;">85 %</span></span>
+            <input id="esc-vol-weapons" data-audio-ch="weapons" type="range" min="0" max="100" step="1" value="85" style="width:100%;accent-color:#ef4444;cursor:pointer;" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;">
+            <span style="display:flex;justify-content:space-between;align-items:center;"><strong>📻 Autoradio</strong><span id="esc-vol-radio-val" style="font-variant-numeric:tabular-nums;color:#f8fafc;">65 %</span></span>
+            <input id="esc-vol-radio" data-audio-ch="radio" type="range" min="0" max="100" step="1" value="65" style="width:100%;accent-color:#f59e0b;cursor:pointer;" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;">
+            <span style="display:flex;justify-content:space-between;align-items:center;"><strong>🎙️ Sprachchat</strong><span id="esc-vol-voice-val" style="font-variant-numeric:tabular-nums;color:#f8fafc;">100 %</span></span>
+            <input id="esc-vol-voice" data-audio-ch="voice" type="range" min="0" max="100" step="1" value="100" style="width:100%;accent-color:#a855f7;cursor:pointer;" />
+          </label>
+        </div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px;">
+          <button id="esc-vol-mute" type="button" style="padding:4px 10px;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:rgba(30,41,59,.85);color:#f8fafc;font-size:.74rem;cursor:pointer;">🔊 Ton an</button>
+          <button id="esc-vol-reset" type="button" style="padding:4px 10px;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:rgba(30,41,59,.85);color:#cbd5e1;font-size:.74rem;cursor:pointer;">↺ Standard</button>
+        </div>
+      </details>
       <details class="controller-help" style="margin:8px 0 10px;text-align:left;background:rgba(15,23,42,.55);border:1px solid #334155;border-radius:8px;padding:8px 10px;font-size:.74rem;color:#cbd5e1;">
         <summary style="cursor:pointer;font-weight:600;color:#7dd3fc;">🎮 Controller-Steuerung (PS, Xbox, Switch &amp; Bluetooth am PC &amp; Handy)</summary>
         <div class="controls-grid" style="margin-top:8px;padding:6px 0 0;background:transparent;border:0;">
@@ -119,7 +152,7 @@
           <div><b>RB / R1</b> Waffe wechseln</div>
           <div><b>LB / L1</b> 3D-Ping / Auto-Licht</div>
           <div><b>D-Pad ↑/↓</b> Sniper-Zoom / Flugtempo</div>
-          <div><b>D-Pad → / Start</b> Chat / Menü</div>
+          <div><b>D-Pad ← / → / Start</b> Auto-Radio / Chat / Menü</div>
           <div><b>Select / Share</b> Große Karte</div>
         </div>
       </details>
@@ -144,7 +177,7 @@
       </div>
       <div id="hud-info" class="hud-text">Höhe: -- m ü. NN | FPS: --</div>
       <div id="mp-online-badge" class="mp-online-badge hidden">● <span id="mp-online-count">1 online</span> <span>· ESC Menü</span></div>
-      <div id="hud-hint" class="hud-sub">[F] Flug/Auto · [M] Karte · [1–7] Waffen · [Enter] Chat · [O] Score · [P] Foto · [E] Info</div>
+      <div id="hud-hint" class="hud-sub">[F] Flug/Auto · [V] Kamera · [M] Karte · [1–7] Waffen · [Enter] Chat · [O] Score · [P] Foto · [E] Info</div>
     </div>
     <div class="hud-top-right">
       <canvas id="minimap" width="180" height="180"></canvas>
