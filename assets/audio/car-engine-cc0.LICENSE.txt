@@ -12,8 +12,10 @@ Leerlauf 4.50-6.50 s; Teillast 12.60-13.25 s; Gasstoss 13.75-14.75 s;
 Abtouren 18.00-18.65 s. Keine getrennten Vollgas-Pruefstandsaufnahmen;
 Last und Drehzahl werden mit diesen Klangbereichen modelliert.
 
-Umsetzung: kontinuierliche AudioBufferSource-Loops, gleiche Leistung beim
-Crossfade, AudioParam-Glattung; kein JS-Callback pro Audioblock.
+Umsetzung: Leerlauf ab 0,08 s der PCM-Bank, Loop mit 30292 Samples bei
+24 kHz und phasenangepasster 400-ms-Ueberblendung. Gemeinsame Quelle
+fuer Auspuff, Ansaugung und Resonanzen. Anlasser siehe car-start-cc0.LICENSE.txt.
+Schaltgeraeusche, Schubbetrieb, Reifen, Wind und Aufprall werden synthetisiert.
 Referenzen: MDN AudioBufferSourceNode / AudioParam.setTargetAtTime;
 Antonio-R1/engine-sound-generator (AudioWorklet als Alternative untersucht).
 Es wurde kein Fremdcode uebernommen.

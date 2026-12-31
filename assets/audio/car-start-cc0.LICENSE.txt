@@ -1,0 +1,12 @@
+Datei: car-start-cc0.wav
+Aufnahme: Car Starting and Accelerating
+Urheber: jackthemurray
+Quelle: https://freesound.org/people/jackthemurray/sounds/433584/
+Lizenz: Creative Commons CC0 1.0 Universal
+Lizenztext: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Abgerufen: 31.12.2026
+Ausgangsdatei: https://cdn.freesound.org/previews/433/433584_5618682-hq.mp3
+Bearbeitung: Ausschnitt 1,34 bis 2,56 s, Mono, 24 kHz PCM16,
+Gleichanteil entfernt, Pegel angepasst, Ein- und Ausblendung.
+SHA256 Ausgangs-MP3: b5968ab90cf9d3a55be298fbd8ac8634b29823692f174d5202a4c9a42c32202b
+SHA256 WAV: 1c9ef618a081574432fa0969c0a4c0a967ba1837ced1dec5a75f1dcae9ddcb74
