@@ -8,6 +8,11 @@
 <p class="credit">P90-Modell: <a href="https://quaternius.com/packs/animatedguns.html" target="_blank" rel="noopener">Quaternius (CC0)</a> · Schussaufnahmen: <a href="https://opengameart.org/content/chaingun-pistol-rifle-shotgun-shots" target="_blank" rel="noopener">Michel Baradari (CC BY 3.0)</a>; kurze Ausschnitte und Tonhöhenvariation.</p>
 <p class="credit">Datenquelle: Bayerische Vermessungsverwaltung – www.geodaten.bayern.de (CC BY 4.0) &amp; © OpenStreetMap-Mitwirkende</p>
 <p class="credit">Fotofassaden (entzerrt, retuschiert): Ev. Kirche nach Fotos von <a href="https://commons.wikimedia.org/wiki/File:Ev_kirche_Rednitzhembach_20110705-01.JPG" target="_blank" rel="noopener">Hans A. Rosbach</a>, Bearbeitung ebenfalls <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>; Rother Str. und Wilhelm-Drescher-Str. nach <a href="https://commons.wikimedia.org/wiki/Category:Rednitzhembach" target="_blank" rel="noopener">Wikimedia Commons</a>: Micha Krause (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Bearbeitung ebenso), Flodur63 (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), Kd6=dra (CC0). Baudenkmäler nachmodelliert nach Fotos auf Wikimedia Commons (u. a. Micha Krause, Kd6=dra, Schübel, WMguegafue, Matthias Rex). Texturen &amp; Himmel: Poly Haven (CC0). Bäume: ez-tree (MIT)</p>
+<h2>Amtliche Geodaten &amp; Karten</h2>
+<ul>
+  <li>Bayerische Vermessungsverwaltung (LDBV) – DGM1, DOM20, DOP20, LoD2, ALKIS Tatsächliche Nutzung, LiDAR-Relief: <a href="https://www.geodaten.bayern.de" target="_blank" rel="noopener">www.geodaten.bayern.de</a>, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (für die 3D-Darstellung bearbeitet und abgeleitet).</li>
+  <li>OpenStreetMap-Mitwirkende – Straßennetz, Wege, Infrastruktur und getrennte Nutzungs-Unterklassen: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a>, Lizenz <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL 1.0</a>.</li>
+</ul>
 <h2>Fahrzeugmodelle</h2><ul><li>Honda Civic: <a href="https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251">1991 Honda Civic EG6</a> von <a href="https://sketchfab.com/rifdanzz">rifdanzz</a> (CC Attribution, bearbeitet)</li>
 <li>Volkswagen Fox: <a href="https://sketchfab.com/3d-models/23298d52315f4275b3b58231c41e660f">Volkswagen Fox 3-Door 2003-2021</a> von <a href="https://sketchfab.com/szymonpasterczyk">Merc_TV</a> (CC Attribution, bearbeitet)</li>
 <li>Ford Ka: <a href="https://sketchfab.com/3d-models/d2b74e929d9745ea9d151f8e2b195b17">Ford Ka MK2 2008-2016</a> von <a href="https://sketchfab.com/szymonpasterczyk">Merc_TV</a> (CC Attribution, bearbeitet)</li>
@@ -120,10 +125,10 @@ Positionen und Flächen aus `public/street.json`: © OpenStreetMap-Mitwirkende, 
 
 288 reale Wege und benannte Wander-/Radrouten aus OpenStreetMap (Overpass API): © OpenStreetMap-Mitwirkende, ODbL.
 
-## Interaktive Übersichtskarte &#38; 1m-LiDAR-Geländerelief (`src/mapModal.js`, `src/terrain.js`)
+## Interaktive Übersichtskarte, Nutzungsflächen &#38; 1m-LiDAR-Geländerelief (`src/mapModal.js`, `src/terrain.js`, `scripts/build-land-context.mjs`)
 
-- **Amtliche Bayern-Karten (WMS):** DOP40, DTK25, ALKIS Parzellarkarte, ALKIS Tatsächliche Nutzung, DGM1 Höhenlinien, DGM1 1m-LiDAR-Relief (`by_relief_kombiniert` → `public/assets/tex/lidar_relief*.jpg`), Historische Uraufnahme (1808–1864) — Bayerische Vermessungsverwaltung (LDBV), CC BY 4.0 (&#60;https://geodaten.bayern.de&#62;).
-- **OpenStreetMap &#38; OpenTopoMap:** © OpenStreetMap-Mitwirkende (ODbL) &#38; © OpenTopoMap (CC-BY-SA).
+- **Amtliche Bayern-Karten &#38; Offline-Nutzungsflächen (CC BY 4.0):** DOP20/DOP40, DGM1, DOM20, LoD2, DTK25, ALKIS Parzellarkarte, ALKIS Tatsächliche Nutzung (`by_alkis_tn_komplett`, offline nach Klassen 0–15 normalisiert und bearbeitet), DGM1 Höhenlinien, DGM1 1m-LiDAR-Relief (`by_relief_kombiniert` → `public/assets/tex/lidar_relief*.jpg`), Historische Uraufnahme (1808–1864) — Datenquelle: Bayerische Vermessungsverwaltung (LDBV), www.geodaten.bayern.de, Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **OpenStreetMap &#38; OpenTopoMap:** © OpenStreetMap-Mitwirkende ([ODbL 1.0](https://opendatacommons.org/licenses/odbl/), getrennte Unterklassen-Ergänzung) &#38; © OpenTopoMap (CC-BY-SA).
 - **Live-Wetterdaten (`src/weather.js`):** Open-Meteo (&#60;https://open-meteo.com&#62;), Lizenz **CC BY 4.0**.
 
 - **Kennzeichen-Schriftart (FE-Schrift):** `GL-Nummernschild-Mtl.ttf` von Gutenberg Labo (https://github.com/Gutenberg-Labo/GL-Nummernschild), freie Software mit uneingeschränktem Nutzungs- und Verbreitungsrecht.

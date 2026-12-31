@@ -2,8 +2,8 @@
 // - Große, statische Daten (map/*, assets/cars/*, assets/animals/*, assets/tex/*, assets/audio/*, *.hdr, *.jpg, *.bin, *.bc1, *.etc, *.glb): Cache-First
 // - HTML & JSON-Kataloge: Network-First mit Cache-Fallback, damit neue Versionen & Updates sofort erscheinen!
 
-const ASSET_CACHE = 'rednitz-assets-v5';
-const RUNTIME_CACHE = 'rednitz-runtime-v5';
+const ASSET_CACHE = 'rednitz-assets-v6';
+const RUNTIME_CACHE = 'rednitz-runtime-v6';
 const MAP_TILE_CACHE = 'rednitz-maptiles-v1';
 const MAX_MAP_TILES = 600;
 
@@ -40,6 +40,31 @@ async function trimCache(cacheName, maxEntries) {
   for (let i = 0; i < excess; i++) cache.delete(keys[i]).catch(() => {});
 }
 
+// Older JS bundles can still request the original URLs after a worker upgrade.
+async function legacyAsset(url, missing) {
+  const match = url.pathname.match(/^(.*[/])(?:map[/](roads|roofdetail)[.]json|assets[/]cars[/]far[/]([a-z0-9-]+[.]glb))$/);
+  if (!match) return missing;
+  const root = new URL(match[1], url);
+  const metaUrl = new URL('map/meta.json', root);
+  const response = await fetch(metaUrl, {cache:'no-cache'}).catch(() => caches.match(metaUrl));
+  if (!response?.ok) return missing;
+  const meta = await response.json();
+  const file = match[3];
+  const packed = meta.jsonGzip?.[match[2] + '.json'];
+  if (file && meta.carLodAliases?.[file] === 'near') {
+    const near = new URL('assets/cars/near/' + file, root);
+    return await caches.match(near) || fetch(near);
+  }
+  if (!packed || !/^(roads|roofdetail)-[a-f0-9]{16}[.]json[.]gz$/.test(packed)) return missing;
+  const source = new URL('map/' + packed, root);
+  const data = await caches.match(source) || await fetch(source);
+  if (!data.ok) return missing;
+  const bytes = await data.arrayBuffer();
+  const body = new Uint8Array(bytes)[0] === 31
+    ? new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')) : bytes;
+  return new Response(body, {headers:{'Content-Type':'application/json'}});
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -74,6 +99,7 @@ self.addEventListener('fetch', (event) => {
         const cached = await cache.match(req, { ignoreVary: true });
         if (cached) return cached;
         const res = await fetch(req);
+        if (res.status === 404) return legacyAsset(url, res);
         if (res && res.ok && res.status === 200) {
           cache.put(req, res.clone()).catch(() => {});
         }
@@ -90,6 +116,7 @@ self.addEventListener('fetch', (event) => {
       caches.open(RUNTIME_CACHE).then(async (cache) => {
         const cached = await cache.match(req, { ignoreVary: true });
         const net = fetch(req).then((res) => {
+          if (res.status === 404) return legacyAsset(url, res);
           if (res && res.ok && res.status === 200) cache.put(req, res.clone()).catch(() => {});
           return res;
         }).catch(() => cached);

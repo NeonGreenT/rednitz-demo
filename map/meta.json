@@ -13,8 +13,8 @@
   "maxElev": 456.5099792480469,
   "baseElevation": 313,
   "buildingCount": 26603,
-  "treeCount": 1152619,
-  "bushCount": 459132,
+  "treeCount": 1099500,
+  "bushCount": 443680,
   "carCount": 11207,
   "orthoTiles": [
     {
@@ -507,11 +507,25 @@
   "heightFile": "heights-roads-ae9e991e0b748380.bin",
   "buildingStream": {
     "manifest": "buildings/manifest.json",
-    "roofCollision": "buildings/roof-collision-6e095a82b6222da4.bin.gz"
+    "roofCollision": "buildings/roof-collision-e6ccca87dbd4b912.bin.gz"
   },
   "roadTerrainVersion": 1,
   "jsonGzip": {
-    "roads.json": "roads-b4b029a11ff4ea68.json.gz",
+    "roads.json": "roads-51aedd3773779fb4.json.gz",
     "roofdetail.json": "roofdetail-3848a0fa96bb25c1.json.gz"
+  },
+  "worldContext": {
+    "v": 1,
+    "grid": "context-1aa392ff478f7ff3.bin.gz",
+    "roads": "roads-surface-3c3791d33493fcd4.bin.gz",
+    "habitats": "habitats-e8a89b6223abbf58.bin.gz"
+  },
+  "carLodAliases": {
+    "audi-a3.glb": "near",
+    "vw-up.glb": "near",
+    "ford-fiesta.glb": "near",
+    "bmw-e39.glb": "near",
+    "skoda-superb.glb": "near",
+    "bmw-x1.glb": "near"
   }
 }
