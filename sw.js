@@ -2,8 +2,8 @@
 // - Große, statische Daten (map/*, assets/cars/*, assets/animals/*, assets/tex/*, assets/audio/*, *.hdr, *.jpg, *.bin, *.bc1, *.etc, *.glb): Cache-First
 // - HTML & JSON-Kataloge: Network-First mit Cache-Fallback, damit neue Versionen & Updates sofort erscheinen!
 
-const ASSET_CACHE = 'rednitz-assets-v6';
-const RUNTIME_CACHE = 'rednitz-runtime-v6';
+const ASSET_CACHE = 'rednitz-assets-v7';
+const RUNTIME_CACHE = 'rednitz-runtime-v7';
 const MAP_TILE_CACHE = 'rednitz-maptiles-v1';
 const MAX_MAP_TILES = 600;
 
