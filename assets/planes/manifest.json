@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-31T23:49:58.024Z",
+  "models": [
+    {
+      "file": "piper-pa18.glb",
+      "label": "Piper PA-18 Super Cub",
+      "wingspanM": 10.7,
+      "author": "helijah",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/413e3f81b0db4e0ebba0f27490732770",
+      "sizeBytes": 193212
+    },
+    {
+      "file": "piper-pa28.glb",
+      "label": "Piper PA-28 Cadet",
+      "wingspanM": 9.2,
+      "author": "helijah",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/ba310f1e1ba349c7a54ab9db92e48970",
+      "sizeBytes": 683808
+    },
+    {
+      "file": "tecnam-p92.glb",
+      "label": "TECNAM P.92",
+      "wingspanM": 8.7,
+      "author": "helijah",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/4b1c90cce7f14fa3bcbade0bb8c3d855",
+      "sizeBytes": 514696
+    },
+    {
+      "file": "fk9-mk2.glb",
+      "label": "FK9-Mk2 Ultraleicht",
+      "wingspanM": 9.5,
+      "author": "helijah",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/55b29e08a0c940d7a2c20a3c66b1ccd7",
+      "sizeBytes": 248384
+    },
+    {
+      "file": "ask21-mi.glb",
+      "label": "ASK 21 Mi Motorsegler",
+      "wingspanM": 17,
+      "author": "helijah",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/b69f1e3209ba40dcbb07a662d32736dd",
+      "sizeBytes": 237648
+    },
+    {
+      "file": "cessna-421.glb",
+      "label": "Cessna 421 Golden Eagle",
+      "wingspanM": 12.5,
+      "author": "helijah",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/3d933b6fd5b447dfbc65d05228bbe902",
+      "sizeBytes": 611236
+    }
+  ]
+}

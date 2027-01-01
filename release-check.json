@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sourceCommit": "b10ec2b",
-  "checkedAt": "2026-12-31T22:36:12.840Z",
+  "sourceCommit": "e1ae37e",
+  "checkedAt": "2027-01-01T00:14:41.375Z",
   "checks": {
     "crossings": true,
     "pc": true,
@@ -9,17 +9,17 @@
   },
   "browsers": {
     "pc": {
-      "readyMs": 79148,
-      "carDownloads": 38,
-      "frames": 1319,
-      "drawCalls": 714,
-      "triangles": 9642688,
-      "fps": 74.34882405771239,
+      "readyMs": 82505,
+      "carDownloads": 92,
+      "frames": 1494,
+      "drawCalls": 716,
+      "triangles": 9611555,
+      "fps": 83.83981350428773,
       "heap": {
-        "usedSize": 427136060,
-        "totalSize": 511873024,
-        "embedderHeapUsedSize": 73766640,
-        "backingStorageSize": 834871985
+        "usedSize": 451153300,
+        "totalSize": 525230080,
+        "embedderHeapUsedSize": 76403744,
+        "backingStorageSize": 937929678
       },
       "detailLevel": 5,
       "pixelRatio": 1,
@@ -36,10 +36,10 @@
         "passed": true
       },
       "startup": {
-        "firstControlMs": 79472.80000001192,
+        "firstControlMs": 82734.20000000298,
         "earlyUI": false,
-        "frames": 92,
-        "maxGapMs": 56.400000005960464,
+        "frames": 110,
+        "maxGapMs": 44.6000000089407,
         "lateModels": 0
       },
       "map": {
@@ -49,17 +49,17 @@
       "passed": true
     },
     "mobile": {
-      "readyMs": 100621,
-      "carDownloads": 38,
-      "frames": 823,
-      "drawCalls": 758,
-      "triangles": 8395212,
-      "fps": 34.47069990507213,
+      "readyMs": 115508,
+      "carDownloads": 92,
+      "frames": 839,
+      "drawCalls": 749,
+      "triangles": 8305407,
+      "fps": 34.484764381774504,
       "heap": {
-        "usedSize": 433435064,
-        "totalSize": 472567808,
-        "embedderHeapUsedSize": 74253232,
-        "backingStorageSize": 948830222
+        "usedSize": 449957520,
+        "totalSize": 507809792,
+        "embedderHeapUsedSize": 75145472,
+        "backingStorageSize": 956333084
       },
       "detailLevel": 7,
       "pixelRatio": 1.55,
@@ -76,10 +76,10 @@
         "passed": true
       },
       "startup": {
-        "firstControlMs": 100659.5,
+        "firstControlMs": 115680.20000000298,
         "earlyUI": false,
-        "frames": 80,
-        "maxGapMs": 65.59999999403954,
+        "frames": 81,
+        "maxGapMs": 54.099999994039536,
         "lateModels": 0
       },
       "map": {
@@ -270,13 +270,29 @@
       "bytes": 15984,
       "sha256": "b71f401120e30a95f9097b81648bf1ee54139926a2dd61605baa7f6cd9a79435"
     },
+    "assets/cars/far/audi-quattro.glb": {
+      "bytes": 4720,
+      "sha256": "04c05b853e5e4ece1a3267632811844a3a3a9fa74868f7eaba5e6271bdbf8a97"
+    },
+    "assets/cars/far/bmw-1er.glb": {
+      "bytes": 22988,
+      "sha256": "28c39d552d51a20216d0fee3f21a056761fd82805ada21ffee56e02de9625759"
+    },
     "assets/cars/far/bmw-320i.glb": {
       "bytes": 16124,
       "sha256": "01d2ae02448a96e59ee441163f9aa385955a4e36364237202a934b5e1888a02c"
     },
+    "assets/cars/far/bmw-e30.glb": {
+      "bytes": 6732,
+      "sha256": "52c8aad164d92bf616da21a1ae8a847c7b82cfa8baf7ce194cdbe62454ca1eb1"
+    },
     "assets/cars/far/bmw-e34.glb": {
       "bytes": 36748,
       "sha256": "9c256bace64eaa6168fbfa79e202c3990d0c93be50240c6e63487610cf5221ba"
+    },
+    "assets/cars/far/bmw-e36-m3.glb": {
+      "bytes": 52668,
+      "sha256": "9b5423a0048dbcfde8316b8509f5e2cd58ffef800a39781d702a8399dad3bd61"
     },
     "assets/cars/far/bmw-x6.glb": {
       "bytes": 21772,
@@ -286,6 +302,14 @@
       "bytes": 21952,
       "sha256": "c6ec8c4a8015b84d2b6ec4306154f19dd20d47d66ad80e3f8fb764f2b1fa6588"
     },
+    "assets/cars/far/dacia-duster.glb": {
+      "bytes": 18676,
+      "sha256": "509a09b5d754900ca7e738caebabca2668b6ab101d12896b7184c21507bd21fe"
+    },
+    "assets/cars/far/fiat-500f.glb": {
+      "bytes": 23468,
+      "sha256": "f1c4f7995f7a99fcde136f99a74b6e5eb3d3a3f1fedaffe5e78c6b99842c7427"
+    },
     "assets/cars/far/fiat-ducato.glb": {
       "bytes": 18864,
       "sha256": "3949e9a20d8390f1db1f4a9f18c7bf90f8862e82b67d859d1eb705d29d7c3ca2"
@@ -294,17 +318,89 @@
       "bytes": 20892,
       "sha256": "e44ea7e0892768eff6f0018e46ad6d016c7a585e15fee222a6646e4557415fdb"
     },
+    "assets/cars/far/ford-mustang.glb": {
+      "bytes": 39032,
+      "sha256": "2879799bffd9cc8f72fa39828c5c2b33aed7fef5851b18abf8ee778bba2fc714"
+    },
+    "assets/cars/far/ford-ranger.glb": {
+      "bytes": 4528,
+      "sha256": "585acf633be85d580e8ce4e3ea00a086150c4b9b6e1287271339455a37b5615f"
+    },
+    "assets/cars/far/ford-transit.glb": {
+      "bytes": 28992,
+      "sha256": "5c54ba1c67d0e0c7a0ce238e667fa60b411e13a56783384014e18f51e8f1619e"
+    },
     "assets/cars/far/honda-civic.glb": {
       "bytes": 15552,
       "sha256": "c272b3096aac59a608ba0a7eb67593f9b7732807b4abfdb940a07f8769c16e18"
+    },
+    "assets/cars/far/honda-nsx.glb": {
+      "bytes": 28816,
+      "sha256": "f40186b048eeba1a2d1633f48254f6728be36de03e7ed8a7ede59497c15e51f8"
+    },
+    "assets/cars/far/hyundai-tucson.glb": {
+      "bytes": 19640,
+      "sha256": "358e300e84ff5815d9eaa5eb2265c6899951b3eb70e380f71cf6fe789939af90"
+    },
+    "assets/cars/far/jeep-renegade.glb": {
+      "bytes": 3676,
+      "sha256": "e784fa13890041e28049cadb18a456f7405d3a978c4986a90b3fcd5846655c37"
     },
     "assets/cars/far/land-rover-defender.glb": {
       "bytes": 24616,
       "sha256": "ae40e5e6e6c30bed570b3207ea628ab7b1223e44af2b223fe2e376191df977b3"
     },
+    "assets/cars/far/mazda-mx5.glb": {
+      "bytes": 19040,
+      "sha256": "0d8de8a496efeb56cb3fa4b271a094d0f6673435fddf9affb98ac69a9345d43d"
+    },
+    "assets/cars/far/mazda-rx7.glb": {
+      "bytes": 19536,
+      "sha256": "7a6d2ff994b0de579ef4c27d90f4e21b56eba66dcdfa2452efbb46853f363177"
+    },
+    "assets/cars/far/mercedes-190e.glb": {
+      "bytes": 4860,
+      "sha256": "f676d21ddbfa056cb6790fb8b2b6cd77272bf034140b3305fd0c5a722899d0e9"
+    },
+    "assets/cars/far/mercedes-300sl.glb": {
+      "bytes": 14984,
+      "sha256": "15b842d7ade00ab57878e6ef0fac9ef04ed71ae4e24c8f205c5f1e559e5f147e"
+    },
     "assets/cars/far/mercedes-gclass.glb": {
       "bytes": 16188,
       "sha256": "3e641bd7e0046ec7da90fb295348e82b8a15a70640d4f8a632fc47892456a382"
+    },
+    "assets/cars/far/mercedes-sl65.glb": {
+      "bytes": 28888,
+      "sha256": "5e0ea2ad3f85f0fa20bc264a35395ab8201e462ab46ef19c717c082e7c203105"
+    },
+    "assets/cars/far/mercedes-sprinter.glb": {
+      "bytes": 19268,
+      "sha256": "6f341bc9f865a41cfa791a557a7d97eb13a2e2f27b5a73c68fbc92d231b65e2a"
+    },
+    "assets/cars/far/nissan-gtr-r34.glb": {
+      "bytes": 18984,
+      "sha256": "8855d9ca7af5f6a81680fac1ae3b4ba40e1d522cccc34edbed3bc5fb242efb5d"
+    },
+    "assets/cars/far/peugeot-405.glb": {
+      "bytes": 15856,
+      "sha256": "c41c2b940628e7cdf8d8a3de2ce3eb783c3fec39db67bbe1bca8de0fff92b4e5"
+    },
+    "assets/cars/far/porsche-911-classic.glb": {
+      "bytes": 7344,
+      "sha256": "f573abac760f9d6e2360820e1c2d26d962dd67979b7af04cdc911bb9199d801e"
+    },
+    "assets/cars/far/porsche-911-turbo.glb": {
+      "bytes": 19876,
+      "sha256": "a7ea6a8f4b67fb12de42fe23be00620ad5e5d1e2b5f2edc575e36e6db79db29d"
+    },
+    "assets/cars/far/renault-logan.glb": {
+      "bytes": 11920,
+      "sha256": "1e00232eb1bd15b393eeb89abd1bac2b143162c9bfec3ffea3db9d3067d143ed"
+    },
+    "assets/cars/far/rtw-drk.glb": {
+      "bytes": 11016,
+      "sha256": "e6dc606c71e8ff6600625beaa12348c6aaec5d24031b0266512714f216d66331"
     },
     "assets/cars/far/toyota-corolla-cross.glb": {
       "bytes": 26860,
@@ -322,17 +418,29 @@
       "bytes": 22164,
       "sha256": "e9c59c041e7378c8dc603d58461988ebeb35a7efa126c641646d306178f5bc6a"
     },
+    "assets/cars/far/vw-bus-t2.glb": {
+      "bytes": 8236,
+      "sha256": "84c99c34136a9e630dbade1c58fe8477a673b5f7f557b91c7196a6e3a6ec5ae6"
+    },
     "assets/cars/far/vw-golf.glb": {
       "bytes": 33372,
       "sha256": "1efd9817c607a277c77feeffaeb795f7aaa7af57f197a488efce4b349a4e1bdd"
+    },
+    "assets/cars/far/vw-kaefer.glb": {
+      "bytes": 6052,
+      "sha256": "0bf934d8acfd69a11f07eea746edcc3bd4cb275a5f83ad63bfdaae302a79068f"
+    },
+    "assets/cars/far/vw-t3.glb": {
+      "bytes": 10204,
+      "sha256": "465d21bc00c7d6939ca4175244ad97e5e93f3f4d6dc659afd83a9ee4a4108343"
     },
     "assets/cars/far/vw-transporter.glb": {
       "bytes": 18664,
       "sha256": "ec18f476272b52a3dd029294d4f8a3f6ad9ea64e4e38c0ceea63497276025865"
     },
     "assets/cars/manifest.json": {
-      "bytes": 11409,
-      "sha256": "06b20307a4e3ef1a6aa23e791a281fcf247c65107fca41fdc087fe0b19552800"
+      "bytes": 20955,
+      "sha256": "07b9bd7abae9cb8f3468b1d251c83179eb1cc38a6d690092ac070d639741edb7"
     },
     "assets/cars/near/audi-a3.glb": {
       "bytes": 910804,
@@ -342,13 +450,29 @@
       "bytes": 362460,
       "sha256": "93d3f9be5de9e221f28e5ea05d2f7f6a8455b264464a9db7da599af3ecd9532b"
     },
+    "assets/cars/near/audi-quattro.glb": {
+      "bytes": 393720,
+      "sha256": "ef4d700395a637febb99085893eccc189d9d28d0bc0a6b17db79aa78a7b81794"
+    },
+    "assets/cars/near/bmw-1er.glb": {
+      "bytes": 732396,
+      "sha256": "269aedd28e285ecc9043acf15a228d37ee3cc0bad2c1fd8b3d84a596bc9ad576"
+    },
     "assets/cars/near/bmw-320i.glb": {
       "bytes": 744088,
       "sha256": "dc3e0c6b11f0ca2945723fdb2bf15cb521a1b8ba0bdf89e661cdefc207871d02"
     },
+    "assets/cars/near/bmw-e30.glb": {
+      "bytes": 234348,
+      "sha256": "d46159fe13d17f6eebc5d2e69e3d655d3ef8ee73f418de9f041ed1699aeba4cc"
+    },
     "assets/cars/near/bmw-e34.glb": {
       "bytes": 1530752,
       "sha256": "b979afde65339cab74bbdbd8fa84c5ac481522cce682fb069a8a142838c89501"
+    },
+    "assets/cars/near/bmw-e36-m3.glb": {
+      "bytes": 610740,
+      "sha256": "9596e0af0f707eb38efaa757f8a74f9cd33b4b6833b190afa68491bbab1268ae"
     },
     "assets/cars/near/bmw-e39.glb": {
       "bytes": 1521176,
@@ -366,6 +490,14 @@
       "bytes": 285720,
       "sha256": "72d4ad66dcbd0bc87e24899ce93c38f3e6a01b23168d3fe6d125d9ee47d8f686"
     },
+    "assets/cars/near/dacia-duster.glb": {
+      "bytes": 253960,
+      "sha256": "ae1befe07e6315dcdead68bd00011a289071ffcd1e60bd2da6aad6fd82e4ca01"
+    },
+    "assets/cars/near/fiat-500f.glb": {
+      "bytes": 294732,
+      "sha256": "931cb11b84a917190c4fca9ee2cd0aadc6cdfe840e9b607d63bdaa22a848ecd1"
+    },
     "assets/cars/near/fiat-ducato.glb": {
       "bytes": 283556,
       "sha256": "97b37ca49475d4257b7c50371af5867b1e9623f78ce3ad291f578fed1040e9ac"
@@ -378,17 +510,89 @@
       "bytes": 158240,
       "sha256": "c3b14e447dd0850bc6fb008d921ba84dad31af76acf0c33dd77ee9f3e2be23be"
     },
+    "assets/cars/near/ford-mustang.glb": {
+      "bytes": 1008336,
+      "sha256": "3be2e07fadab9c91a5eb07b2d71fe13aec436eca2c6345b97af8cf4135e353cf"
+    },
+    "assets/cars/near/ford-ranger.glb": {
+      "bytes": 111772,
+      "sha256": "8522d2c1b531a40003d23fa89819adb36732c14ea9ce946e6cd6cd8846cfec1c"
+    },
+    "assets/cars/near/ford-transit.glb": {
+      "bytes": 125768,
+      "sha256": "202cc2763ff46d788469d68431ebf18891d6a7afb15e2ba841303b75e04e054f"
+    },
     "assets/cars/near/honda-civic.glb": {
       "bytes": 437656,
       "sha256": "c26d90ee5bbfd84a9ee758b71d727869c69d46c6b812fdd5bad3805ebb3d17f0"
+    },
+    "assets/cars/near/honda-nsx.glb": {
+      "bytes": 341376,
+      "sha256": "479c6804b89c550cf1402caa9752081fc77a64eff3bc97a4733155e05558319d"
+    },
+    "assets/cars/near/hyundai-tucson.glb": {
+      "bytes": 238620,
+      "sha256": "a7403645faaab41a2630d8783f79b06485eba1e696cb0767e888c22e0fc61d39"
+    },
+    "assets/cars/near/jeep-renegade.glb": {
+      "bytes": 87924,
+      "sha256": "f1082aea6ac1a8cf5c785cd1de1fa57979c301da00c32397d635bcc8fa8a1e34"
     },
     "assets/cars/near/land-rover-defender.glb": {
       "bytes": 362980,
       "sha256": "8e75f0785df22a8c1410eeddcedbc0a62807dcfab21d426bbca92a0c62f8ef2b"
     },
+    "assets/cars/near/mazda-mx5.glb": {
+      "bytes": 191260,
+      "sha256": "b8f836b6adc125be7fb34a4239dda4a76b88708689487ad20b8c6eb1b3433d56"
+    },
+    "assets/cars/near/mazda-rx7.glb": {
+      "bytes": 278892,
+      "sha256": "ca665dbb674dd0fe1155cb45b0383b5876c7fb372959669ece02d41d0ea821f3"
+    },
+    "assets/cars/near/mercedes-190e.glb": {
+      "bytes": 73452,
+      "sha256": "a17c2d17dbe51005284a4c6f029defc9add68eb8eafc99e20f9f052cb1f56671"
+    },
+    "assets/cars/near/mercedes-300sl.glb": {
+      "bytes": 233568,
+      "sha256": "2ea19f2f19ab5ffac8acca6cbac393d97ad5c1d8ec6b74b6a5f649d861df9cd3"
+    },
     "assets/cars/near/mercedes-gclass.glb": {
       "bytes": 142732,
       "sha256": "064bf8b4c5b3b2c03cb656a179541f2833935d0c812fdb5d74399103505896c9"
+    },
+    "assets/cars/near/mercedes-sl65.glb": {
+      "bytes": 729296,
+      "sha256": "23fa8c04e7eefdad241cc29ed6622af4ebeb238ab356cd8113e23af1e7514d84"
+    },
+    "assets/cars/near/mercedes-sprinter.glb": {
+      "bytes": 602224,
+      "sha256": "1fdc0d2a02347d2b9e33cff5626b0090f16c4a4054b2e21f35d6bbe2afec7a42"
+    },
+    "assets/cars/near/nissan-gtr-r34.glb": {
+      "bytes": 300756,
+      "sha256": "8465fba91584283b5a62e8283117c3984de8085cc3cd9d07b5b0b2fa83a80af8"
+    },
+    "assets/cars/near/peugeot-405.glb": {
+      "bytes": 312416,
+      "sha256": "3f0c9a65f8b3687fdcecdfe3569aae5fcbfcfe79919f0360eeca3b52118e8a2c"
+    },
+    "assets/cars/near/porsche-911-classic.glb": {
+      "bytes": 289372,
+      "sha256": "aca0e0bf6d1c7b2e1b803d278d95f8051d9b0b6408829c50ba521d2fe2d2fa8c"
+    },
+    "assets/cars/near/porsche-911-turbo.glb": {
+      "bytes": 363428,
+      "sha256": "342451c49afec9efdad38ea2b6c9cbed03c02c12983d693143c2b3ec9d1b09b4"
+    },
+    "assets/cars/near/renault-logan.glb": {
+      "bytes": 647608,
+      "sha256": "c7be610407ec12467f6147a3f783264d8cd5017c6ed51de063f3a30c86f1b377"
+    },
+    "assets/cars/near/rtw-drk.glb": {
+      "bytes": 347196,
+      "sha256": "cc5ef3843606a7db55310c8147232918cc8427522eb8b58895869153fa9b71ab"
     },
     "assets/cars/near/skoda-superb.glb": {
       "bytes": 1670852,
@@ -410,9 +614,21 @@
       "bytes": 295036,
       "sha256": "27e864ea57950122c454b9aa818385f5ede8d254cb19c4db866f5ab7141ce6ce"
     },
+    "assets/cars/near/vw-bus-t2.glb": {
+      "bytes": 429084,
+      "sha256": "0ea600f665414352391bd5b1ed22178cc05d1c94c844220b445ff5f49854c495"
+    },
     "assets/cars/near/vw-golf.glb": {
       "bytes": 745040,
       "sha256": "71e8f1d295e550f41fdd430494ff0a4098d25d69ce1cbc5ba791d204935ac7a4"
+    },
+    "assets/cars/near/vw-kaefer.glb": {
+      "bytes": 300892,
+      "sha256": "a4ef1de68ca9d617d404bfa8bf97312c25cd4490f3c77b3e552c153668605871"
+    },
+    "assets/cars/near/vw-t3.glb": {
+      "bytes": 121812,
+      "sha256": "af9d517e619fe6328d9411e9e65058bd681a7a7a8d12a4d95fcc6af974317a92"
     },
     "assets/cars/near/vw-transporter.glb": {
       "bytes": 582692,
@@ -426,9 +642,9 @@
       "bytes": 472434,
       "sha256": "b38d0c6cc2d85b060faa857044b26ecdb85d01563a4dee21a6ee5e8ecbea2f8f"
     },
-    "assets/ez-tree.es-DCZ03jqE.js": {
+    "assets/ez-tree.es-CYdHV3dk.js": {
       "bytes": 3998389,
-      "sha256": "f69cdfc03f86adf98f755340ae6e8232f148802a178db763aac2a5eca3dbe1f2"
+      "sha256": "0f8ae3816a72d051a02c0f15770339784df69fb2f1f5ea1813db91ceab277ef8"
     },
     "assets/facades/kirche_chor_s.jpg": {
       "bytes": 260355,
@@ -514,13 +730,13 @@
       "bytes": 116712,
       "sha256": "478b075b809b7d4afb36ea5d86419acc652c90f9829c190c0f41c1cae0c7e715"
     },
-    "assets/geometryWarmup-bkYuS-3s.js": {
-      "bytes": 3809,
-      "sha256": "d4aed2570c7650bc7bd38012b97660555c0d747cf2b057352d1dedf0019b737a"
+    "assets/geometryWarmup-BibCtpMl.js": {
+      "bytes": 4141,
+      "sha256": "80a0f906db7ed70ac9ee79874b55c44cefb47a810f107d640c42b0d089c3a60e"
     },
-    "assets/index-BGC8o_j4.js": {
-      "bytes": 2112157,
-      "sha256": "0e4f3411bbb9fd9b066d0321b231d8f9eb8b55c5f98ac2d892fb0252c4cd82cb"
+    "assets/index-CC4nU9tV.js": {
+      "bytes": 2142000,
+      "sha256": "53938cae0dc9c82b89c37bafd58908389ea07d4391e8a0172a0efca0fee5e705"
     },
     "assets/index-CwcA5KXV.css": {
       "bytes": 36755,
@@ -678,17 +894,45 @@
       "bytes": 12863,
       "sha256": "a482264f28f0b5a6074b5cf43ccab91d4101834e705aeb252d3195fe7d796233"
     },
-    "assets/perfProfiler-sun2wiET.js": {
+    "assets/perfProfiler-T_rwGCQs.js": {
       "bytes": 12462,
-      "sha256": "3cb86374c0ca7d7a97f8ae173a45e80eda342b3328c36d65802b3dc0b21c9a98"
+      "sha256": "ab164c7ef49b1805edc5df6dc6490eecbbcc43220414e15baa4d553f962ddd3a"
+    },
+    "assets/planes/ask21-mi.glb": {
+      "bytes": 237648,
+      "sha256": "fff292bf95fb32a0c0761681b135481291ec1e2e818d14dc5f39ce15e39e0a7f"
+    },
+    "assets/planes/cessna-421.glb": {
+      "bytes": 611236,
+      "sha256": "f0e3bb0d61379b1ffc5e010557f86b5cfb8d57ddb51d37413ffc83a2c0e308bd"
+    },
+    "assets/planes/fk9-mk2.glb": {
+      "bytes": 248384,
+      "sha256": "18fa3f78489cbf991bbf8ce05f0d44e7de6b923ce471ffab819c2c63076dbb3c"
+    },
+    "assets/planes/manifest.json": {
+      "bytes": 1722,
+      "sha256": "fd081a7c457a160f0f85f68d9c334db1e1d010d70017abc8d5d5283c305710d1"
+    },
+    "assets/planes/piper-pa18.glb": {
+      "bytes": 193212,
+      "sha256": "a1080d5801f99058b653855379d354738e9b6dc86112e4644949f832885277cf"
+    },
+    "assets/planes/piper-pa28.glb": {
+      "bytes": 683808,
+      "sha256": "42ffa5f23c26c77328095488f0a19672a2aa84ceb85b176b7e98abdc58035615"
+    },
+    "assets/planes/tecnam-p92.glb": {
+      "bytes": 514696,
+      "sha256": "f9615984a2a2d91f8e5d77eba2bba78dd15a032645475672691f4525d165be97"
     },
     "assets/satellites.json": {
       "bytes": 24015,
       "sha256": "170c88fff05f63595d99b6badbec3d894b44d54585a28c2b8b35f0b15bd1f800"
     },
-    "assets/session-CTIKBNhr.js": {
-      "bytes": 70797,
-      "sha256": "7b4602a73559f547a7ff56d9aa88a908bae88ab85406fa4a1b547937070f6b58"
+    "assets/session-CFcV9EXQ.js": {
+      "bytes": 77959,
+      "sha256": "f5d07bac48a6d20bb1a234e92a7624426157383cfbd4ccbe505c77013084af51"
     },
     "assets/sky_1k.hdr": {
       "bytes": 1435119,
@@ -698,9 +942,9 @@
       "bytes": 2141108,
       "sha256": "2d655a01208f448818b714a6a3842b0bd8b88b01c86eada7d0aae77afea959fa"
     },
-    "assets/staticInstanceBatches-PD__y0zN.js": {
+    "assets/staticInstanceBatches-f6AhB-RL.js": {
       "bytes": 3047,
-      "sha256": "07fb7f80be3845dc794a39ed260cd9818405609f731ab64810c920fd9b7a1ba0"
+      "sha256": "38cb944643ba6ce98da850c2977440d1dc63831de2902f91239b805ea0b88982"
     },
     "assets/tex/asphalt_col.jpg": {
       "bytes": 2441637,
@@ -798,13 +1042,69 @@
       "bytes": 795613,
       "sha256": "c7af0892690fecfd1dbc976206c88abe55c2bcc40ee7800e2b07cd38a4dd7ff2"
     },
-    "assets/weaponAssets-BQnFCTX6.js": {
-      "bytes": 1191,
-      "sha256": "2a7f1dd8b510861f8059954bfafb556a5a28193d39bbe5a4bd6d05dab5011678"
+    "assets/vehicles/bagger.glb": {
+      "bytes": 1079944,
+      "sha256": "daa286b6e6c5ea7c1e679755505bce6fb2ae67f315d7a2ca2d81dfae02bea4e0"
     },
-    "assets/weaponModels-DWKP707-.js": {
+    "assets/vehicles/baggerlader-jcb.glb": {
+      "bytes": 1475288,
+      "sha256": "18644994ecb0b1068a2a646ae779390f0e516ecbb2d44a46fda85364dfd76fb1"
+    },
+    "assets/vehicles/gabelstapler.glb": {
+      "bytes": 340856,
+      "sha256": "7ed78fe8e4e85477c8862d1aeac74624c90883636dc44596469ea7fcf52ee7ea"
+    },
+    "assets/vehicles/kipper.glb": {
+      "bytes": 416276,
+      "sha256": "5939a58841b80ee4ef13c807f998bd77ca60c3e6cb21421f3e338ac9f5309a70"
+    },
+    "assets/vehicles/maehdrescher.glb": {
+      "bytes": 690412,
+      "sha256": "1a5f46fb70997b5b53631b2e008fcd168f3f88d87c94219095961bfd315bb80f"
+    },
+    "assets/vehicles/manifest.json": {
+      "bytes": 5569,
+      "sha256": "6b25542aa44c1072155859fdcec2b0911fb126271d95ea2ebd8cb76ca4797cb0"
+    },
+    "assets/vehicles/planierraupe.glb": {
+      "bytes": 566872,
+      "sha256": "c481da3136e24366ebb7919d66b3b7d647bb8d67f54d2407fab3a4f7994c5e79"
+    },
+    "assets/vehicles/radlader-jcb.glb": {
+      "bytes": 781600,
+      "sha256": "f1c6b3e0f7a44bc222b5249fb3512b45acc2fe96d5c75ed23d3d48e7e1a65396"
+    },
+    "assets/vehicles/strassenwalze.glb": {
+      "bytes": 657564,
+      "sha256": "b0fc2eb634a2ca54118fe4220defe035468450874f8c6ad231d69d32b6394870"
+    },
+    "assets/vehicles/traktor_1.glb": {
+      "bytes": 657872,
+      "sha256": "a7f2960dd761c308d5d54524e75b32d86e1bff9eb84cdc6eecd9a0dc280da71b"
+    },
+    "assets/vehicles/traktor_2.glb": {
+      "bytes": 508944,
+      "sha256": "8c25b0df465f098e58bfe037705746e09f85d1bcd43d58cb43225efd29114e3d"
+    },
+    "assets/vehicles/traktor-hof.glb": {
+      "bytes": 1002732,
+      "sha256": "9d46e778519652d52da7aaeeae77ef21917bee5bb58b1332604d796d1908f849"
+    },
+    "assets/vehicles/traktor-zetor.glb": {
+      "bytes": 798048,
+      "sha256": "08bd094259371fb83f4965277ca7cbb5074a346c38948157f4c6c41049df5feb"
+    },
+    "assets/vehicles/turmdrehkran.glb": {
+      "bytes": 917220,
+      "sha256": "28d5d14d0b9628164072bbae8a9c3a121d251b76cc8eeead2f72c2be0d9685f2"
+    },
+    "assets/weaponAssets-dV6WF6G0.js": {
+      "bytes": 1191,
+      "sha256": "16120ef258e450b0f68ceb3bbd4decb60abae87056de7b591358d25c0a481ef8"
+    },
+    "assets/weaponModels-DJWcE61U.js": {
       "bytes": 7880,
-      "sha256": "da796681ce17fff2821a607a874db1c0d4524d7762fb0714879d1f9fbdaf7617"
+      "sha256": "59f4df9916775e5930d156cf8dd96ab58e1c279e0e41ba98fec63ed808ace1fe"
     },
     "assets/weapons/LICENSES.md": {
       "bytes": 1419,
@@ -831,12 +1131,12 @@
       "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
     },
     "credits.html": {
-      "bytes": 17892,
-      "sha256": "ee5310342b27d70a1868b47f97bd7f626610df8dd7841144c90e36a0ead41360"
+      "bytes": 25711,
+      "sha256": "327be256d933ca4f08cf592c5f8fbe3e2f5d95314496c66e48fdb7b45d8b0cf3"
     },
     "index.html": {
       "bytes": 22001,
-      "sha256": "4b0c102c8a692568de4c6e117630082ac166a0f57fb67bbf0e9632bdd444a92d"
+      "sha256": "753c949f9a425d674e08c9bb7943678856a8a019632a1e7cc107177a095332a7"
     },
     "infra.json": {
       "bytes": 76981,
@@ -1684,7 +1984,7 @@
     },
     "map/buildings/manifest.json": {
       "bytes": 32034,
-      "sha256": "cc04bff8c5ac5c50976a5a635b46e232d4c9f5e1933aaaa819eebb80ed64ed68"
+      "sha256": "ccc583d1e3c751a115959a4a3ad81a2da1503a540e72463c156be9369fb92d32"
     },
     "map/buildings/roof-collision-e6ccca87dbd4b912.bin.gz": {
       "bytes": 3201153,
@@ -3300,7 +3600,7 @@
     },
     "version.json": {
       "bytes": 55,
-      "sha256": "72621c3dd1d300b9764caa766911ac6049e7891113acc5d06c37b40119b21927"
+      "sha256": "41a7c3b28584db1f77b35a56619eaf81b97db597c145b37b4a5449436ae79a4d"
     }
   }
 }

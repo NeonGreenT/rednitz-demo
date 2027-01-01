@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-12-26T20:06:24.439Z",
+  "note": "Staged open-licensed Arbeits- & Nutzfahrzeuge (CC BY 4.0) – bereit fuer spaetere Platzierung.",
+  "models": [
+    {
+      "file": "traktor_2.glb",
+      "id": "tractor-f09ddded",
+      "category": "landwirtschaft",
+      "label": "Traktor (modern)",
+      "targetLengthM": 4.4,
+      "author": "Objaverse / Sketchfab",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sizeBytes": 508944,
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/tractor-f09ddded/tractor-f09ddded.glb"
+    },
+    {
+      "file": "traktor_1.glb",
+      "id": "tractor-278fc1e0",
+      "category": "landwirtschaft",
+      "label": "Traktor (klassisch)",
+      "targetLengthM": 4.1,
+      "author": "le0tard",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/278fc1e0516c401eba358d3aa2e55635",
+      "sizeBytes": 657872,
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/tractor-278fc1e0/tractor-278fc1e0.glb"
+    },
+    {
+      "file": "gabelstapler.glb",
+      "id": "forklift-5dc8cc11",
+      "category": "bau",
+      "label": "Gabelstapler",
+      "targetLengthM": 2.8,
+      "author": "Objaverse / Sketchfab",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sizeBytes": 340856,
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/forklift-5dc8cc11/forklift-5dc8cc11.glb"
+    },
+    {
+      "file": "lieferwagen.glb",
+      "id": "french-delivery-van-a350a422",
+      "category": "nutzfahrzeug",
+      "label": "Lieferwagen",
+      "targetLengthM": 4.9,
+      "author": "Objaverse / Sketchfab",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb",
+      "sizeBytes": 465640,
+      "downloadUrl": "https://huggingface.co/datasets/codepawl/objaverse-clean-glb/resolve/main/objects/french-delivery-van-a350a422/french-delivery-van-a350a422.glb"
+    },
+    {
+      "file": "traktor-zetor.glb",
+      "id": "traktor-zetor",
+      "category": "landwirtschaft",
+      "label": "Traktor Zetor",
+      "targetLengthM": 4.2,
+      "author": "Michael_P",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/16d799890d6c499a8762677449b9e179",
+      "sizeBytes": 798048
+    },
+    {
+      "file": "traktor-hof.glb",
+      "id": "traktor-hof",
+      "category": "landwirtschaft",
+      "label": "Grüner Hof-Traktor",
+      "targetLengthM": 4.4,
+      "author": "sheldon.bean",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/e9e844f2f9364044a181ce8f38a83dc3",
+      "sizeBytes": 1002732
+    },
+    {
+      "file": "maehdrescher.glb",
+      "id": "maehdrescher",
+      "category": "landwirtschaft",
+      "label": "John Deere Mähdrescher",
+      "targetLengthM": 8.8,
+      "author": "OwenNielsen",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/9edb72613ddf4a2cafe82cf844824d49",
+      "sizeBytes": 690412
+    },
+    {
+      "file": "bagger.glb",
+      "id": "bagger",
+      "category": "bau",
+      "label": "Kettenbagger",
+      "targetLengthM": 7.8,
+      "author": "tori1243",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/940258497f9f4eba9710bb359a9e777e",
+      "sizeBytes": 1079944
+    },
+    {
+      "file": "baggerlader-jcb.glb",
+      "id": "baggerlader-jcb",
+      "category": "bau",
+      "label": "JCB 3CX Baggerlader",
+      "targetLengthM": 6.2,
+      "author": "Kyle Burton",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/5b2d02e1c1c14deba0f9c8d75fff54b6",
+      "sizeBytes": 1475288
+    },
+    {
+      "file": "radlader-jcb.glb",
+      "id": "radlader-jcb",
+      "category": "bau",
+      "label": "JCB Radlader",
+      "targetLengthM": 5.8,
+      "author": "rollthebryce",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/7c1b41c38b3747aeb3d12298aec42376",
+      "sizeBytes": 781600
+    },
+    {
+      "file": "strassenwalze.glb",
+      "id": "strassenwalze",
+      "category": "bau",
+      "label": "Straßenwalze",
+      "targetLengthM": 4.8,
+      "author": "Lassi Kaukonen",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/02c2ffa7c88f40fca1718e568adebda6",
+      "sizeBytes": 657564
+    },
+    {
+      "file": "planierraupe.glb",
+      "id": "planierraupe",
+      "category": "bau",
+      "label": "Planierraupe",
+      "targetLengthM": 5.4,
+      "author": "RobbyHollister",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/2137d93b5a804161bc65b44d583aa68e",
+      "sizeBytes": 566872
+    },
+    {
+      "file": "kipper.glb",
+      "id": "kipper",
+      "category": "bau",
+      "label": "Baustellen-Kipper",
+      "targetLengthM": 7.2,
+      "author": "ElectroNick",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/781c616da8f44982a59cb3fc3fa67f98",
+      "sizeBytes": 416276
+    },
+    {
+      "file": "turmdrehkran.glb",
+      "id": "turmdrehkran",
+      "category": "bau",
+      "label": "Turmdrehkran",
+      "targetLengthM": 36,
+      "author": "Chamod1999",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://sketchfab.com/3d-models/49851dc7a51b43bda6aea06856c26a85",
+      "sizeBytes": 917220
+    }
+  ]
+}
