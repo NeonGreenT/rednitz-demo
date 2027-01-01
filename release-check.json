@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sourceCommit": "2741c01",
-  "checkedAt": "2027-01-01T15:34:52.595Z",
+  "sourceCommit": "3e39c7d",
+  "checkedAt": "2027-01-01T17:18:04.695Z",
   "checks": {
     "crossings": true,
     "pc": true,
@@ -9,20 +9,20 @@
   },
   "browsers": {
     "pc": {
-      "readyMs": 87184,
+      "readyMs": 75451,
       "carDownloads": 92,
-      "frames": 1397,
-      "drawCalls": 730,
-      "triangles": 9694665,
-      "fps": 68.41277371361709,
+      "frames": 1014,
+      "drawCalls": 397,
+      "triangles": 5660485,
+      "fps": 56.63646055434288,
       "heap": {
-        "usedSize": 476614492,
-        "totalSize": 575467520,
-        "embedderHeapUsedSize": 94237560,
-        "backingStorageSize": 1655635052
+        "usedSize": 469683688,
+        "totalSize": 539324416,
+        "embedderHeapUsedSize": 93067768,
+        "backingStorageSize": 1649775498
       },
-      "detailLevel": 5,
-      "pixelRatio": 1,
+      "detailLevel": 3,
+      "pixelRatio": 0.85,
       "position": [
         1180,
         19.1300048828125,
@@ -36,10 +36,10 @@
         "passed": true
       },
       "startup": {
-        "firstControlMs": 88136.60000002384,
+        "firstControlMs": 75890.39999997616,
         "earlyUI": false,
-        "frames": 103,
-        "maxGapMs": 93.2999999821186,
+        "frames": 62,
+        "maxGapMs": 115.09999999403954,
         "lateModels": 0
       },
       "map": {
@@ -49,17 +49,17 @@
       "passed": true
     },
     "mobile": {
-      "readyMs": 78746,
+      "readyMs": 74004,
       "carDownloads": 92,
-      "frames": 789,
-      "drawCalls": 761,
-      "triangles": 8360965,
-      "fps": 34.52665207945145,
+      "frames": 710,
+      "drawCalls": 871,
+      "triangles": 9135374,
+      "fps": 34.45298620218462,
       "heap": {
-        "usedSize": 465007316,
-        "totalSize": 511483904,
-        "embedderHeapUsedSize": 75943984,
-        "backingStorageSize": 994586533
+        "usedSize": 485922164,
+        "totalSize": 554598400,
+        "embedderHeapUsedSize": 100395832,
+        "backingStorageSize": 1930556874
       },
       "detailLevel": 7,
       "pixelRatio": 1.55,
@@ -76,10 +76,10 @@
         "passed": true
       },
       "startup": {
-        "firstControlMs": 78832.90000000596,
+        "firstControlMs": 74071.10000002384,
         "earlyUI": false,
-        "frames": 80,
-        "maxGapMs": 54.30000001192093,
+        "frames": 77,
+        "maxGapMs": 124.2000000178814,
         "lateModels": 0
       },
       "map": {
@@ -642,9 +642,9 @@
       "bytes": 472631,
       "sha256": "ce10bc91f0318dd098f90b3922e08611239525ea62d3153bb7465fab3a9d78bb"
     },
-    "assets/ez-tree.es-DVKerLBH.js": {
+    "assets/ez-tree.es-DeGQjAKs.js": {
       "bytes": 3998389,
-      "sha256": "f5a40ab29525df094eca97d8a94797bca4872332ab2553f7f94aeb2f9c185485"
+      "sha256": "dbe852f3f66e41b84a6a16fb52f9a937f6b8f1b13783a4b055d613ca20ac73a7"
     },
     "assets/facades/kirche_chor_s.jpg": {
       "bytes": 260355,
@@ -730,17 +730,17 @@
       "bytes": 116712,
       "sha256": "478b075b809b7d4afb36ea5d86419acc652c90f9829c190c0f41c1cae0c7e715"
     },
-    "assets/geometryWarmup-DSvZvPmo.js": {
+    "assets/geometryWarmup-DARbGV7o.js": {
       "bytes": 4447,
-      "sha256": "0df9cff50498115ce3bec2b2b3d96acb64e749e96088641f91d0de3250dd58e9"
+      "sha256": "c751ef0ea21d1c1d7d0500b26be0667d4f94677e9b10600064e1682701847449"
+    },
+    "assets/index-BmQ0zWsX.js": {
+      "bytes": 2180319,
+      "sha256": "da67e7586559c5813c1dc055847d845a62d9f7b86522946de973f5c1d0d7471d"
     },
     "assets/index-Dg3_J-Qb.css": {
       "bytes": 36814,
       "sha256": "e30361bb3d2eda56d33eb60d6d8705de223c419bdfbd7ea7ecec691bb684ecb5"
-    },
-    "assets/index-TNBoIwap.js": {
-      "bytes": 2179671,
-      "sha256": "e6753fd97153a84703cdff961fd52a46d488003b341c0db85fab1e6106d22b2a"
     },
     "assets/loading/01_rednitz_rednitzhembach_st_antonius_hero.webp": {
       "bytes": 196916,
@@ -890,13 +890,13 @@
       "bytes": 1087,
       "sha256": "a388bf32e3c2f6b02c30228c0896893c82aa678a00b96614a848e358c6da3a12"
     },
-    "assets/perfProfiler-CjZLQ-79.js": {
-      "bytes": 12462,
-      "sha256": "77e7bc79e405a66cc3d3438f7b56e2f6a74575781b7c757ed616aaec6f38e571"
-    },
     "assets/perfProfiler-Co_xH08v.js": {
       "bytes": 12863,
       "sha256": "2f8fb027f08e8be3bf5b8ac02ae9ae694d9a4914db3060ee85ba2b0388b07da1"
+    },
+    "assets/perfProfiler-Yhz0WqK0.js": {
+      "bytes": 12462,
+      "sha256": "e3ec5fb516ed613f9818de7fcb73fcffa1395fafc4adfc24ad5cabe9ca8be934"
     },
     "assets/planes/ask21-mi.glb": {
       "bytes": 237648,
@@ -930,9 +930,9 @@
       "bytes": 24015,
       "sha256": "170c88fff05f63595d99b6badbec3d894b44d54585a28c2b8b35f0b15bd1f800"
     },
-    "assets/session-mo8mTJkQ.js": {
+    "assets/session-XGvfY63f.js": {
       "bytes": 79156,
-      "sha256": "40611c27b7faca54450cc1216dcd770603399773a0b3ad03a6d485738fe08bae"
+      "sha256": "46d4a7085424fb3a851b9ddb692c6ec3a8d6d02914379dff7955789edc80a151"
     },
     "assets/sky_1k.hdr": {
       "bytes": 1435119,
@@ -942,9 +942,9 @@
       "bytes": 2141108,
       "sha256": "2d655a01208f448818b714a6a3842b0bd8b88b01c86eada7d0aae77afea959fa"
     },
-    "assets/staticInstanceBatches-CdgDzp2u.js": {
+    "assets/staticInstanceBatches-DBQ0cRNl.js": {
       "bytes": 3047,
-      "sha256": "a0c7e5f1c7310b7332577a42c83d623ccc7aeb092fc28699592fb0a2e0b9b862"
+      "sha256": "49787a81b1a079d0b5c69ddf4dedb769cd8208136ce40e546f1e5776d0dde283"
     },
     "assets/tex/asphalt_col.jpg": {
       "bytes": 2441637,
@@ -1098,13 +1098,13 @@
       "bytes": 917220,
       "sha256": "28d5d14d0b9628164072bbae8a9c3a121d251b76cc8eeead2f72c2be0d9685f2"
     },
-    "assets/weaponAssets-gwexlDw6.js": {
+    "assets/weaponAssets-_fUc1KPM.js": {
       "bytes": 1191,
-      "sha256": "f8a987f4131006a065904e5df548732ddfe0f44c3c3e6ad29720738b2c8ba56e"
+      "sha256": "6727a7d7f3cd4642f3a5ecb069c44bed27e21b5c7a8a7f04c7ec6c9804a04c77"
     },
-    "assets/weaponModels-ttwbD1uk.js": {
+    "assets/weaponModels-UbxjSb8e.js": {
       "bytes": 7880,
-      "sha256": "35008d32f80cc11b2a3b8a6a489fbdc0259ba77b5f43887211224867af35f034"
+      "sha256": "41b7616516832e9b67445965845a53960a1b3346b53173beeb60a18ec64d1242"
     },
     "assets/weapons/LICENSES.md": {
       "bytes": 1419,
@@ -1136,7 +1136,7 @@
     },
     "index.html": {
       "bytes": 22004,
-      "sha256": "6b0ed0bfdcc8054effc443db4e43276e9d7599e929779c1096432dc1f69114da"
+      "sha256": "2c490f6560ff374c7cf6821e46ee3451d715df545699c34aaed89822690bd397"
     },
     "infra.json": {
       "bytes": 76981,
@@ -1984,7 +1984,7 @@
     },
     "map/buildings/manifest.json": {
       "bytes": 32034,
-      "sha256": "bc5605a4657c4de9aa1dfc9296d6f66937137b5787a087c541f69c0d67b91b01"
+      "sha256": "10ceb1868bbb944e96bb88c4e824dcacd311207cdf0af7a76e476df5457e2bea"
     },
     "map/buildings/roof-collision-e6ccca87dbd4b912.bin.gz": {
       "bytes": 3201153,
@@ -4192,7 +4192,7 @@
     },
     "version.json": {
       "bytes": 55,
-      "sha256": "f434e4090628d71fde9561bc2bef750ddee266b11efc713cd8017abb772eec3e"
+      "sha256": "ff91da42a2f781fe43cf0428fb02b5204a3296d5e69271213855f70cddf1eeaf"
     }
   }
 }
